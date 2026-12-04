@@ -1,25 +1,92 @@
 [
   {
-    "id": "1b41a7b58ac6",
-    "puesto": "Coordinador/a técnico/a de  mantenimiento de redes – 4 h/semana",
-    "empresa": "Neighpart Servicios Internacionales SL",
+    "id": "d2e2318c1639",
+    "puesto": "Técnico/a de nóminas y Seguridad Social – 100 % remoto, tiempo parcial (a3innuva)",
+    "empresa": "Tax Partners",
     "ubicacion": "Madrid",
     "modalidad": "REMOTO",
-    "horario": "Tiempo parcial",
-    "salario": "11 - 13 € / hora (Según convenio, a concretar)",
-    "url": "https://jobtoday.com/es/trabajo/coordinador-a-tecnico-a-de-mantenimiento-de-redes-4-h-semana-lZG1Ey",
-    "fuente": "Job Today",
+    "horario": "Jornada parcial - tarde",
+    "salario": "No especificado",
+    "url": "https://www.infojobs.net/madrid/tecnico-nominas-seguridad-social-100-remoto-tiempo-parcial-a3innuva/of-i44f5d57222459e8a31995e8e97cdb4?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
+    "fuente": "InfoJobs",
+    "clasificacion": "A",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Gestión administrativa, contable y documental: contable"
+    ],
+    "requisitos_verificar": [],
+    "motivo": "Teletrabajo 100% compatible. Horario: Turno de tarde + Tiempo parcial / media jornada. Oportunidad sólida en Administración / Gestión / Contabilidad donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata.",
+    "fecha_publicacion": "2026-12-03T18:29:36Z",
+    "fecha_procesada": "2026-12-04T14:56:33.252863+00:00"
+  },
+  {
+    "id": "f65091609c80",
+    "puesto": "Técnico/a Soporte Usuarios/as",
+    "empresa": "Grupo Sermicro",
+    "ubicacion": "Barcelona",
+    "modalidad": "REMOTO",
+    "horario": "No especificado",
+    "salario": "Sin especificar",
+    "url": "https://www.tecnoempleo.com/tecnico-soporte-usuarios-as-grupo-sermicro/windows-hardware/rf-99f61fc9c25623a52545",
+    "fuente": "Tecnoempleo",
     "clasificacion": "B",
     "estado": "NUEVA",
     "requisitos_cumple": [
-      "Administración de sistemas y redes: redes, cisco, soporte it",
-      "Gestión administrativa, contable y documental: administración"
+      "Administración de sistemas y redes: soporte técnico, helpdesk, soporte a usuarios",
+      "Aviónica, hardware y sistemas críticos: hardware"
     ],
     "requisitos_verificar": [
       "Confirmar con la empresa compatibilidad con tiempo parcial por la tarde o fin de semana"
     ],
-    "motivo": "Teletrabajo 100% compatible. Horario: Tiempo parcial / media jornada. Oportunidad sólida en Sistemas / Redes / ASIR + Administración / Gestión / Contabilidad donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata.",
-    "fecha_publicacion": "1796141535807",
-    "fecha_procesada": "2026-12-02T02:46:01.290792+00:00"
+    "motivo": "Teletrabajo 100% compatible. Horario: Tiempo parcial / media jornada. Oportunidad sólida en Sistemas / Redes / ASIR + Aviónica / Electrónica / Simulación donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata.",
+    "fecha_publicacion": "Thu, 03 Dec 2026 08:54:30 +0000",
+    "fecha_procesada": "2026-12-04T14:56:33.158719+00:00"
+  },
+  {
+    "id": "7571b8e591f7",
+    "puesto": "Jefe/a Comunicaciones y Ciberseguridad",
+    "empresa": "Michael Page",
+    "ubicacion": "A Coruña",
+    "modalidad": "REMOTO",
+    "horario": "No especificado",
+    "salario": "54000 € - 54000 €  Bruto/año",
+    "url": "https://www.tecnoempleo.com/jefe-comunicaciones-ciberseguridad-michael-page/ciberseguridad/rf-cad4113f32b733738b47",
+    "fuente": "Tecnoempleo",
+    "clasificacion": "B",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Aviónica, hardware y sistemas críticos: defensa",
+      "Ciberseguridad y protección de sistemas: ciberseguridad"
+    ],
+    "requisitos_verificar": [
+      "Confirmar con la empresa compatibilidad con tiempo parcial por la tarde o fin de semana"
+    ],
+    "motivo": "Teletrabajo 100% compatible. Horario: Tiempo parcial / media jornada. Oportunidad sólida en Aviónica / Electrónica / Simulación + Ciberseguridad donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata.",
+    "fecha_publicacion": "Fri, 04 Dec 2026 08:56:48 +0000",
+    "fecha_procesada": "2026-12-04T14:56:33.054594+00:00"
+  },
+  {
+    "id": "ace09bd53d2d",
+    "puesto": "Desarrollador/a Sotware",
+    "empresa": "HAYS",
+    "ubicacion": "hibrido",
+    "modalidad": "REMOTO",
+    "horario": "No especificado",
+    "salario": "Sin especificar",
+    "url": "https://www.tecnoempleo.com/desarrollador-sotware-hays/c-net-framework/rf-99151a1712e31355174e",
+    "fuente": "Tecnoempleo",
+    "clasificacion": "B",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Automatización y scripting: python, powershell, sql",
+      "Gestión administrativa, contable y documental: erp"
+    ],
+    "requisitos_verificar": [
+      "Verificar certificación específica Microsoft Azure",
+      "Confirmar con la empresa compatibilidad con tiempo parcial por la tarde o fin de semana"
+    ],
+    "motivo": "Teletrabajo 100% compatible. Horario: Tiempo parcial / media jornada. Oportunidad sólida en Administración / Gestión / Contabilidad + Desarrollo / Automatización donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata.",
+    "fecha_publicacion": "Fri, 04 Dec 2026 10:33:54 +0000",
+    "fecha_procesada": "2026-12-04T14:56:33.029330+00:00"
   }
 ]
