@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "id": "772626c400f1",
+    "puesto": "Desarrollador/a COBOL AS/400 (Bilbao-híbrido)",
+    "empresa": "ECNA",
+    "ubicacion": "hibrido",
+    "modalidad": "REMOTO",
+    "horario": "No especificado",
+    "salario": "27000 € - 39000 €  Bruto/año",
+    "url": "https://www.tecnoempleo.com/desarrollador-cobol-400-bilbao-hibrido-ecna/ibm-iseries-400-db2/rf-bc461dfe9298b3422f48",
+    "fuente": "Tecnoempleo",
+    "clasificacion": "B",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Automatización y scripting: sql"
+    ],
+    "requisitos_verificar": [
+      "Confirmar con la empresa compatibilidad con tiempo parcial por la tarde o fin de semana"
+    ],
+    "motivo": "Teletrabajo 100% compatible. Horario: Tiempo parcial / media jornada. Oportunidad sólida en Desarrollo / Automatización donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata.",
+    "fecha_publicacion": "Mon, 07 Dec 2026 17:32:28 +0000",
+    "fecha_procesada": "2026-12-07T19:45:02.815285+00:00"
+  }
+]
