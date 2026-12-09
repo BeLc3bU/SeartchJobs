@@ -1,24 +1,44 @@
 [
   {
-    "id": "772626c400f1",
-    "puesto": "Desarrollador/a COBOL AS/400 (Bilbao-híbrido)",
-    "empresa": "ECNA",
+    "id": "891ce6c946e7",
+    "puesto": "Programador React/Python",
+    "empresa": "HAYS",
     "ubicacion": "hibrido",
     "modalidad": "REMOTO",
     "horario": "No especificado",
-    "salario": "27000 € - 39000 €  Bruto/año",
-    "url": "https://www.tecnoempleo.com/desarrollador-cobol-400-bilbao-hibrido-ecna/ibm-iseries-400-db2/rf-bc461dfe9298b3422f48",
+    "salario": "30000 € - 36000 €  Bruto/año",
+    "url": "https://www.tecnoempleo.com/programador-react-python-hays/typescript-sql/rf-796c156f32209340754a",
     "fuente": "Tecnoempleo",
+    "clasificacion": "A",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Automatización y scripting: python, sql, typescript, react"
+    ],
+    "requisitos_verificar": [],
+    "motivo": "Teletrabajo 100% compatible. Horario: Turno de tarde. Oportunidad sólida en Desarrollo / Automatización donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata.",
+    "fecha_publicacion": "Wed, 09 Dec 2026 09:03:00 +0000",
+    "fecha_procesada": "2026-12-09T21:11:20.382559+00:00"
+  },
+  {
+    "id": "c44210bd208f",
+    "puesto": "Sales Assistant Sprinter Albacenter",
+    "empresa": "SPRINTER MEGACENTROS DEL DEPORTE",
+    "ubicacion": "Albacete",
+    "modalidad": "PRESENCIAL",
+    "horario": "Jornada parcial - indiferente",
+    "salario": "No especificado",
+    "url": "https://www.infojobs.net/albacete/sales-assistant-sprinter-albacenter/of-i2de2747a414ed0806d95c983afc83d?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
+    "fuente": "InfoJobs",
     "clasificacion": "B",
     "estado": "NUEVA",
     "requisitos_cumple": [
-      "Automatización y scripting: sql"
+      "Gestión de material, almacén y control de calidad: stock"
     ],
     "requisitos_verificar": [
       "Confirmar con la empresa compatibilidad con tiempo parcial por la tarde o fin de semana"
     ],
-    "motivo": "Teletrabajo 100% compatible. Horario: Tiempo parcial / media jornada. Oportunidad sólida en Desarrollo / Automatización donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata.",
-    "fecha_publicacion": "Mon, 07 Dec 2026 17:32:28 +0000",
-    "fecha_procesada": "2026-12-07T19:45:02.815285+00:00"
+    "motivo": "Posición local en Hellín/Albacete. Horario: Tiempo parcial / media jornada. Oportunidad sólida en Logística / Calidad / Procedimientos donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata.",
+    "fecha_publicacion": "2026-12-09T07:53:39Z",
+    "fecha_procesada": "2026-12-09T21:11:20.429505+00:00"
   }
 ]
