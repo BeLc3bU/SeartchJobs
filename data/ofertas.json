@@ -1,5 +1,31 @@
 [
   {
+    "id": "52c738446452",
+    "puesto": "Administrador/a de Sistemas Microsoft (Windows Server, SQL Server y PowerShell) - Media Jornada",
+    "empresa": "BOYCOR",
+    "ubicacion": "Madrid",
+    "modalidad": "REMOTO",
+    "horario": "Jornada parcial - indiferente",
+    "salario": "No especificado",
+    "url": "https://www.infojobs.net/madrid/administrador-sistemas-microsoft-windows-server-sql-server-powershell-media-jornada/of-ie562ce0a5245c7a0632a1cae3801eb?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
+    "fuente": "InfoJobs",
+    "clasificacion": "B",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Administración de sistemas y redes: windows server",
+      "Automatización y scripting: powershell, automatización, sql",
+      "Gestión administrativa, contable y documental: administración"
+    ],
+    "requisitos_verificar": [
+      "Verificar nivel de inglés formal B2",
+      "Verificar nivel de inglés formal C1",
+      "Confirmar con la empresa compatibilidad con tiempo parcial por la tarde o fin de semana"
+    ],
+    "motivo": "Teletrabajo 100% compatible. Horario: Tiempo parcial / media jornada. Oportunidad sólida en Sistemas / Redes / ASIR + Administración / Gestión / Contabilidad + Desarrollo / Automatización donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata.",
+    "fecha_publicacion": "2026-12-17T08:06:21Z",
+    "fecha_procesada": "2026-12-17T13:16:07.590753+00:00"
+  },
+  {
     "id": "4da4c5a2786a",
     "puesto": "Helpdesk N1 – Euskera e Inglés (remoto, jornada parcial)",
     "empresa": "SOSmatic",
@@ -44,32 +70,8 @@
       "Verificar nivel de inglés formal C1",
       "Confirmar con la empresa compatibilidad con tiempo parcial por la tarde o fin de semana"
     ],
-    "motivo": "Teletrabajo 100% compatible. Horario: Tiempo parcial / media jornada. Oportunidad sólida en Desarrollo / Automatización + Sistemas / Redes / ASIR + Administración / Gestión / Contabilidad donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata.",
+    "motivo": "Teletrabajo 100% compatible. Horario: Tiempo parcial / media jornada. Oportunidad sólida en Sistemas / Redes / ASIR + Administración / Gestión / Contabilidad + Desarrollo / Automatización donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata.",
     "fecha_publicacion": "2026-12-15T10:37:31Z",
     "fecha_procesada": "2026-12-16T02:24:38.813212+00:00"
-  },
-  {
-    "id": "084c93bf300e",
-    "puesto": "Desarrollador Python",
-    "empresa": "HAYS",
-    "ubicacion": "100% En remoto",
-    "modalidad": "REMOTO",
-    "horario": "No especificado",
-    "salario": "Sin especificar",
-    "url": "https://www.tecnoempleo.com/desarrollador-python-hays/apis-git/rf-fb68121bb2ead307c646",
-    "fuente": "Tecnoempleo",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Automatización y scripting: python, git",
-      "Gestión administrativa, contable y documental: administración",
-      "Ciberseguridad y protección de sistemas: ciberseguridad"
-    ],
-    "requisitos_verificar": [
-      "Confirmar con la empresa compatibilidad con tiempo parcial por la tarde o fin de semana"
-    ],
-    "motivo": "Teletrabajo 100% compatible. Horario: Tiempo parcial / media jornada. Oportunidad sólida en Desarrollo / Automatización + Administración / Gestión / Contabilidad + Ciberseguridad donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata.",
-    "fecha_publicacion": "Mon, 14 Dec 2026 07:46:58 +0000",
-    "fecha_procesada": "2026-12-15T01:57:09.202526+00:00"
   }
 ]
