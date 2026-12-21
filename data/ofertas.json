@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "id": "c8fd80ca2c26",
+    "puesto": "Helpdesk N1 – Gallego e Inglés (remoto, jornada parcial)",
+    "empresa": "SOSmatic",
+    "ubicacion": "Vigo",
+    "modalidad": "REMOTO",
+    "horario": "Jornada parcial - tarde",
+    "salario": "No especificado",
+    "url": "https://www.infojobs.net/vigo/helpdesk-n1-gallego-ingles-remoto-jornada-parcial/of-i184c830cfe41f78e9822a297102c1b?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
+    "fuente": "InfoJobs",
+    "clasificacion": "B",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Administración de sistemas y redes: redes, lan, wan, tcp/ip"
+    ],
+    "requisitos_verificar": [
+      "Verificar nivel de inglés formal B2"
+    ],
+    "motivo": "Teletrabajo 100% compatible. Horario: Turno de tarde + Fin de semana + Tiempo parcial / media jornada. Oportunidad sólida en Sistemas / Redes / ASIR donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata.",
+    "fecha_publicacion": "2026-12-21T10:55:49Z",
+    "fecha_procesada": "2026-12-21T15:34:49.954127+00:00"
+  },
+  {
+    "id": "fa10b2bc0622",
+    "puesto": "Técnico con Business Central",
+    "empresa": "Michael Page",
+    "ubicacion": "hibrido",
+    "modalidad": "REMOTO",
+    "horario": "No especificado",
+    "salario": "Sin especificar",
+    "url": "https://www.tecnoempleo.com/tecnico-con-business-central-michael-page/dynamics-365-business-central/rf-c81211a512ce73307c4e",
+    "fuente": "Tecnoempleo",
+    "clasificacion": "B",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Gestión administrativa, contable y documental: contabilidad"
+    ],
+    "requisitos_verificar": [
+      "Confirmar con la empresa compatibilidad con tiempo parcial por la tarde o fin de semana"
+    ],
+    "motivo": "Teletrabajo 100% compatible. Horario: Tiempo parcial / media jornada. Oportunidad sólida en Administración / Gestión / Contabilidad donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata.",
+    "fecha_publicacion": "Mon, 21 Dec 2026 07:33:44 +0000",
+    "fecha_procesada": "2026-12-21T15:34:49.927899+00:00"
+  }
+]
