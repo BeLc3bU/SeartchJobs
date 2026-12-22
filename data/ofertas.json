@@ -1,5 +1,29 @@
 [
   {
+    "id": "2f3f3ce89b6e",
+    "puesto": "Técnico/a de Sistemas Windows / Linux (N1) – 24x7",
+    "empresa": "TENEA Tecnologías",
+    "ubicacion": "Madrid",
+    "modalidad": "REMOTO",
+    "horario": "Jornada intensiva - indiferente",
+    "salario": "No especificado",
+    "url": "https://www.infojobs.net/madrid/tecnico-sistemas-windows-linux-n1-24x7/of-i37369d975848078ab038c32b31fc0d?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
+    "fuente": "InfoJobs",
+    "clasificacion": "B",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Administración de sistemas y redes: linux, centos, windows server, active directory",
+      "Automatización y scripting: bash, powershell",
+      "Gestión administrativa, contable y documental: administración"
+    ],
+    "requisitos_verificar": [
+      "Verificar certificación en marco ITIL"
+    ],
+    "motivo": "Teletrabajo 100% compatible. Horario: Fin de semana. Oportunidad sólida en Desarrollo / Automatización + Sistemas / Redes / ASIR + Administración / Gestión / Contabilidad donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata.",
+    "fecha_publicacion": "2026-12-22T09:16:47Z",
+    "fecha_procesada": "2026-12-22T14:11:21.424626+00:00"
+  },
+  {
     "id": "c8fd80ca2c26",
     "puesto": "Helpdesk N1 – Gallego e Inglés (remoto, jornada parcial)",
     "empresa": "SOSmatic",
