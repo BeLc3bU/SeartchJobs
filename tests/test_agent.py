@@ -19,22 +19,70 @@ class TestProfileMatcher(unittest.TestCase):
     def setUp(self):
         self.matcher = ProfileMatcher()
 
-    def test_remoto_espana_sysadmin_parcial_tarde_clase_a(self):
+    def test_remoto_atencion_cliente_chat_email_tarde_clase_a(self):
         oferta = {
-            "puesto": "Administrador de Sistemas Linux y Redes",
-            "descripcion": "Buscamos un administrador de sistemas con experiencia en Debian, Ubuntu, Active Directory. Modalidad: 100% teletrabajo en tiempo parcial tardes.",
+            "puesto": "Agente de Atención al Cliente (Chat y Email)",
+            "descripcion": "Empresa de servicios digitales busca agente para soporte a usuarios y resolución de incidencias vía chat, ticketing y correo electrónico. Requisitos: manejo de Zendesk o similar y buena redacción. Modalidad 100% teletrabajo en horario de tarde de 16:00 a 20:00.",
             "ubicacion": "Remoto España",
             "modalidad": "REMOTO",
-            "horario": "Tiempo parcial por la tarde"
+            "horario": "Turno de tarde"
         }
         res = self.matcher.evaluar_oferta(oferta)
         self.assertEqual(res["clasificacion"], "A")
-        self.assertTrue(any("Linux" in c or "sistemas" in c for c in res["requisitos_cumple"]))
+        self.assertTrue(any("Atención al cliente" in c or "soporte" in c.lower() for c in res["requisitos_cumple"]))
         self.assertEqual(len(res["requisitos_verificar"]), 0)
+
+    def test_remoto_data_entry_grabacion_datos_tarde_clase_a(self):
+        oferta = {
+            "puesto": "Grabador / Grabadora de Datos (Data Entry)",
+            "descripcion": "Empresa busca profesional para grabación de datos, digitalización, transcripción y verificación de información en hojas de cálculo Excel y Google Sheets. 100% trabajo desde casa. Turno de tarde.",
+            "ubicacion": "España",
+            "modalidad": "REMOTO",
+            "horario": "Turno de tarde"
+        }
+        res = self.matcher.evaluar_oferta(oferta)
+        self.assertEqual(res["clasificacion"], "A")
+        self.assertTrue(any("Grabación de datos" in c or "data entry" in c.lower() for c in res["requisitos_cumple"]))
+
+    def test_remoto_auxiliar_administrativo_gestion_documental_tarde_clase_a(self):
+        oferta = {
+            "puesto": "Auxiliar Administrativa y Gestión Documental",
+            "descripcion": "Gestión de facturación, albaranes, pedidos y archivo con Excel y herramientas ofimáticas. Horario vespertino de tardes. Puesto 100% teletrabajo.",
+            "ubicacion": "España",
+            "modalidad": "REMOTO",
+            "horario": "Turno de tarde"
+        }
+        res = self.matcher.evaluar_oferta(oferta)
+        self.assertEqual(res["clasificacion"], "A")
+        self.assertTrue(any("Administración" in c or "administrativ" in c.lower() for c in res["requisitos_cumple"]))
+
+    def test_remoto_ecommerce_pedidos_tarde_clase_a(self):
+        oferta = {
+            "puesto": "Atención al Cliente Ecommerce y Gestión de Pedidos",
+            "descripcion": "Tienda online busca persona para resolución de incidencias en pedidos, seguimiento de envíos y atención postventa por chat y email. 100% teletrabajo. Horario parcial tardes.",
+            "ubicacion": "España",
+            "modalidad": "REMOTO",
+            "horario": "Tiempo parcial tarde"
+        }
+        res = self.matcher.evaluar_oferta(oferta)
+        self.assertEqual(res["clasificacion"], "A")
+        self.assertTrue(any("Ecommerce" in c or "pedidos" in c.lower() for c in res["requisitos_cumple"]))
+
+    def test_remoto_moderacion_contenidos_tarde_clase_a(self):
+        oferta = {
+            "puesto": "Moderador / Moderadora de Contenidos Online",
+            "descripcion": "Plataforma digital selecciona personas para moderación de contenidos, control de calidad y revisión de textos e imágenes según directrices. 100% teletrabajo en turno de tarde.",
+            "ubicacion": "España",
+            "modalidad": "REMOTO",
+            "horario": "Turno de tarde"
+        }
+        res = self.matcher.evaluar_oferta(oferta)
+        self.assertEqual(res["clasificacion"], "A")
+        self.assertTrue(any("Moderación" in c or "moderador" in c.lower() for c in res["requisitos_cumple"]))
 
     def test_descarte_jornada_completa(self):
         oferta = {
-            "puesto": "Administrador de Sistemas Linux y Redes",
+            "puesto": "Auxiliar Administrativo y Grabación de Datos",
             "descripcion": "Puesto 100% remoto en España. Jornada completa de 40 horas semanales de lunes a viernes.",
             "ubicacion": "Remoto España",
             "modalidad": "REMOTO",
@@ -44,46 +92,82 @@ class TestProfileMatcher(unittest.TestCase):
         self.assertEqual(res["clasificacion"], "C")
         self.assertIn("tiempo completo", res["motivo"].lower())
 
-    def test_descarte_presencial_madrid(self):
+    def test_descarte_presencial(self):
         oferta = {
-            "puesto": "Técnico de Soporte e Infraestructura",
-            "descripcion": "Puesto presencial obligatorio en nuestras oficinas centrales de Madrid.",
-            "ubicacion": "Madrid",
+            "puesto": "Auxiliar de Atención al Cliente y Facturación",
+            "descripcion": "Puesto presencial obligatorio en nuestras oficinas de Albacete.",
+            "ubicacion": "Albacete",
             "modalidad": "PRESENCIAL",
             "horario": "Media jornada tarde"
         }
         res = self.matcher.evaluar_oferta(oferta)
         self.assertEqual(res["clasificacion"], "C")
-        self.assertIn("restricciones de ubicación", res["motivo"].lower())
+        self.assertTrue("teletrabajo" in res["motivo"].lower() or "remoto" in res["motivo"].lower() or "ubicación" in res["motivo"].lower())
 
-    def test_descarte_albacete_turno_manana(self):
+    def test_descarte_turno_manana(self):
         oferta = {
-            "puesto": "Técnico Informático y Redes",
-            "descripcion": "Mantenimiento informático presencial en Albacete capital. Horario: Turno de mañana de 08:00 a 15:00.",
-            "ubicacion": "Albacete",
-            "modalidad": "PRESENCIAL",
+            "puesto": "Grabador de Datos y Atención al Cliente",
+            "descripcion": "Soporte y gestión de datos en teletrabajo. Horario: Turno de mañana de 08:00 a 14:00.",
+            "ubicacion": "Remoto",
+            "modalidad": "REMOTO",
             "horario": "Turno de mañana"
         }
         res = self.matcher.evaluar_oferta(oferta)
         self.assertEqual(res["clasificacion"], "C")
         self.assertIn("turno de mañana", res["motivo"].lower())
 
-    def test_albacete_turno_tarde_avionica_clase_a(self):
+    def test_descarte_ventas_comision_llamada_fria(self):
         oferta = {
-            "puesto": "Técnico de Mantenimiento Electrónico y Calibración",
-            "descripcion": "Diagnóstico de hardware, instrumentación, banco de pruebas y calibración electrónica en Hellín. Horario: Turno de tarde de 15:00 a 22:00.",
-            "ubicacion": "Hellín",
-            "modalidad": "PRESENCIAL",
+            "puesto": "Teleoperador Comercial / Venta Telefónica",
+            "descripcion": "Captación activa de clientes, concertación de visitas y venta a puerta fría por emisión de llamadas. Salario base + altas comisiones por ventas. Teletrabajo tarde.",
+            "ubicacion": "Remoto",
+            "modalidad": "REMOTO",
+            "horario": "Turno de tarde"
+        }
+        res = self.matcher.evaluar_oferta(oferta)
+        self.assertEqual(res["clasificacion"], "C")
+        self.assertTrue("comercial" in res["motivo"].lower() or "comisi" in res["motivo"].lower() or "ventas" in res["motivo"].lower())
+
+    def test_descarte_autonomo_freelance(self):
+        oferta = {
+            "puesto": "Agente de Soporte y Tramitación Remota",
+            "descripcion": "Buscamos profesional independiente bajo contrato mercantil. Imprescindible estar dado de alta como autónomo / freelance en RETA. Teletrabajo tardes.",
+            "ubicacion": "Remoto",
+            "modalidad": "REMOTO",
+            "horario": "Media jornada tarde"
+        }
+        res = self.matcher.evaluar_oferta(oferta)
+        self.assertEqual(res["clasificacion"], "C")
+        self.assertTrue("autónomo" in res["motivo"].lower() or "autonom" in res["motivo"].lower() or "mercantil" in res["motivo"].lower() or "freelance" in res["motivo"].lower())
+
+    def test_descarte_titulacion_universitaria(self):
+        oferta = {
+            "puesto": "Coordinador/a de Operaciones y Calidad",
+            "descripcion": "Supervisión de procesos de atención. Imprescindible carrera universitaria, licenciatura o grado universitario finalizado.",
+            "ubicacion": "Remoto",
+            "modalidad": "REMOTO",
+            "horario": "Media jornada tarde"
+        }
+        res = self.matcher.evaluar_oferta(oferta)
+        self.assertEqual(res["clasificacion"], "C")
+        self.assertTrue("universitaria" in res["motivo"].lower() or "bachiller" in res["motivo"].lower() or "grado" in res["motivo"].lower())
+
+    def test_compatibilidad_bachillerato(self):
+        oferta = {
+            "puesto": "Agente de Soporte al Usuario (Chat y Tickets)",
+            "descripcion": "Atención a usuarios y resolución de incidencias en plataforma web. Requisitos: Bachillerato o Educación Secundaria Obligatoria, manejo de ofimática. Teletrabajo tardes.",
+            "ubicacion": "Remoto",
+            "modalidad": "REMOTO",
             "horario": "Turno de tarde"
         }
         res = self.matcher.evaluar_oferta(oferta)
         self.assertEqual(res["clasificacion"], "A")
-        self.assertTrue(any("Aviónica" in c or "hardware" in c for c in res["requisitos_cumple"]))
+        self.assertTrue(any("Atención al cliente" in c or "soporte" in c.lower() for c in res["requisitos_cumple"]))
 
     def test_remoto_fin_de_semana_clase_a(self):
         oferta = {
-            "puesto": "Operador de Sistemas y Soporte IT",
-            "descripcion": "Monitorización y soporte de sistemas los fines de semana (sábados y domingos). 100% teletrabajo.",
+            "puesto": "Operador / Operadora de Atención al Cliente Online",
+            "descripcion": "Resolución de incidencias y soporte por chat a clientes los fines de semana (sábados y domingos). 100% teletrabajo.",
             "ubicacion": "España",
             "modalidad": "REMOTO",
             "horario": "Fin de semana"
@@ -93,8 +177,8 @@ class TestProfileMatcher(unittest.TestCase):
 
     def test_descarte_horario_no_especificado_sin_parcial_clase_c(self):
         oferta = {
-            "puesto": "Técnico de Redes y Seguridad",
-            "descripcion": "Gestión de redes WAN, switches Cisco, VPN y firewall. Modalidad teletrabajo.",
+            "puesto": "Auxiliar Administrativo de Facturación",
+            "descripcion": "Gestión de albaranes y facturas con Excel. Modalidad teletrabajo desde casa.",
             "ubicacion": "España",
             "modalidad": "REMOTO",
             "horario": "No especificado"
@@ -103,46 +187,34 @@ class TestProfileMatcher(unittest.TestCase):
         self.assertEqual(res["clasificacion"], "C")
         self.assertIn("No especifica turno de tarde", res["motivo"])
 
-    def test_descarte_jornada_parcial_manana(self):
-        oferta = {
-            "puesto": "Administrador de Sistemas Linux",
-            "descripcion": "Gestión de servidores Linux y soporte técnico. Horario parcial en turno de mañana.",
-            "ubicacion": "España",
-            "modalidad": "REMOTO",
-            "horario": "Jornada parcial - mañana"
-        }
-        res = self.matcher.evaluar_oferta(oferta)
-        self.assertEqual(res["clasificacion"], "C")
-        self.assertIn("turno de mañana", res["motivo"].lower())
-
     def test_remoto_tiempo_parcial_flexible_clase_b(self):
         oferta = {
-            "puesto": "Técnico de Redes y Seguridad",
-            "descripcion": "Gestión de redes WAN, switches Cisco, VPN y firewall. Modalidad teletrabajo 20 horas semanales.",
+            "puesto": "Grabador de Datos y Soporte Administrativo",
+            "descripcion": "Entrada de datos en hojas de cálculo y soporte por email. Modalidad teletrabajo 20 horas semanales.",
             "ubicacion": "España",
             "modalidad": "REMOTO",
             "horario": "Tiempo parcial"
         }
         res = self.matcher.evaluar_oferta(oferta)
         self.assertEqual(res["clasificacion"], "B")
-        self.assertTrue(any("tiempo parcial" in v.lower() for v in res["requisitos_verificar"]))
+        self.assertTrue(any("tiempo parcial" in v.lower() or "horario" in v.lower() for v in res["requisitos_verificar"]))
 
-    def test_remoto_administrativo_contable_tarde_clase_a(self):
+    def test_remoto_soporte_con_ingles_clase_b(self):
         oferta = {
-            "puesto": "Auxiliar Administrativo y Gestión Documental",
-            "descripcion": "Gestión de facturación, albaranes, pedidos y conciliación bancaria con Excel y ERP. Horario vespertino de tardes. Puesto 100% teletrabajo.",
+            "puesto": "Atención al Cliente por Chat y Correo",
+            "descripcion": "Soporte técnico básico y consultas de clientes vía chat y correo. Se requiere inglés nivel B2 para comunicaciones escritas puntuales. Teletrabajo en turno de tarde.",
             "ubicacion": "España",
             "modalidad": "REMOTO",
             "horario": "Turno de tarde"
         }
         res = self.matcher.evaluar_oferta(oferta)
-        self.assertEqual(res["clasificacion"], "A")
-        self.assertTrue(any("Administración" in c or "contable" in c for c in res["requisitos_cumple"]))
+        self.assertEqual(res["clasificacion"], "B")
+        self.assertTrue(any("inglés" in v.lower() or "b2" in v.lower() for v in res["requisitos_verificar"]))
 
-    def test_descarte_idioma_ingles(self):
+    def test_descarte_idioma_ingles_completo(self):
         oferta = {
-            "puesto": "Senior Systems Engineer / Linux Sysadmin",
-            "descripcion": "We are looking for a senior systems administrator to join our remote team. Requirements: 5 years experience with Linux, Kubernetes, AWS, and networking. Fully remote from Spain or worldwide.",
+            "puesto": "Remote Customer Support Specialist",
+            "descripcion": "We are looking for a customer support representative to handle incoming chats and emails. Requirements: Fluent English, experience in Zendesk. Fully remote from Spain.",
             "ubicacion": "Remote (Spain)",
             "modalidad": "REMOTO",
             "horario": "Part-time afternoon"
@@ -151,41 +223,16 @@ class TestProfileMatcher(unittest.TestCase):
         self.assertEqual(res["clasificacion"], "C")
         self.assertIn("solo ofertas en español", res["motivo"])
 
-    def test_descarte_ingenieria_universitaria(self):
-        oferta = {
-            "puesto": "Ingeniero/a Civil | Energías Renovables",
-            "descripcion": "Buscamos un ingeniero civil para diseño estructural. Imprescindible carrera universitaria o máster en ingeniería de caminos/civil.",
-            "ubicacion": "Madrid",
-            "modalidad": "REMOTO",
-            "horario": "Media jornada tarde"
-        }
-        res = self.matcher.evaluar_oferta(oferta)
-        self.assertEqual(res["clasificacion"], "C")
-        self.assertIn("FP Grado Superior", res["motivo"])
-
     def test_descarte_profesion_no_afin(self):
         oferta = {
             "puesto": "Ortodoncista Clínicas Dentales",
-            "descripcion": "Seleccionamos odontólogo especialista en ortodoncia para atención a pacientes en Albacete.",
-            "ubicacion": "Albacete",
-            "modalidad": "PRESENCIAL",
+            "descripcion": "Seleccionamos odontólogo especialista en ortodoncia para atención a pacientes.",
+            "ubicacion": "Remoto",
+            "modalidad": "REMOTO",
             "horario": "Turno de tarde"
         }
         res = self.matcher.evaluar_oferta(oferta)
         self.assertEqual(res["clasificacion"], "C")
-        self.assertIn("Profesión no afín", res["motivo"])
-
-    def test_acepta_grado_superior_asir_tiempo_parcial(self):
-        oferta = {
-            "puesto": "Técnico de Sistemas y Redes (ASIR / Grado Superior)",
-            "descripcion": "Buscamos técnico informático con Formación Profesional Grado Superior (ASIR) para administración de Linux, Active Directory, soporte técnico y redes. Jornada parcial 20 horas semanales por la tarde. 100% teletrabajo.",
-            "ubicacion": "España",
-            "modalidad": "REMOTO",
-            "horario": "Tiempo parcial"
-        }
-        res = self.matcher.evaluar_oferta(oferta)
-        self.assertEqual(res["clasificacion"], "A")
-        self.assertTrue(any("sistemas" in c.lower() for c in res["requisitos_cumple"]))
 
 
 class TestDatabaseAndDeduplication(unittest.TestCase):
@@ -358,21 +405,21 @@ class TestTelegramFormatting(unittest.TestCase):
         dispatcher = TelegramDispatcher()
         oferta = {
             "id": "abc123def456",
-            "puesto": "Especialista en Simulación y Electrónica",
-            "empresa": "Airbus / FAS Partner",
+            "puesto": "Agente de Atención al Cliente y Soporte Online",
+            "empresa": "Servicios Digitales SL",
             "clasificacion": "A",
-            "ubicacion": "Albacete",
-            "modalidad": "Presencial Tardes",
+            "ubicacion": "Remoto España",
+            "modalidad": "100% Teletrabajo",
             "horario": "Turno de tarde",
-            "salario": "32.000€ - 38.000€",
-            "requisitos_cumple": ["Aviónica y bancos de prueba", "Diagnóstico de hardware"],
+            "salario": "15.000€ - 18.000€",
+            "requisitos_cumple": ["Atención al cliente y ticketing", "Manejo de ofimática y chat"],
             "requisitos_verificar": [],
-            "motivo": "Excelente adecuación a simuladores C-101 y sistemas críticos.",
-            "url": "https://ofertas.example.com/simulacion",
-            "fuente": "Tecnoempleo"
+            "motivo": "Excelente adecuación al perfil de Rosa para teletrabajo por las tardes.",
+            "url": "https://ofertas.example.com/soporte",
+            "fuente": "InfoJobs"
         }
         html = dispatcher.formatear_oferta_html(oferta)
-        self.assertIn("Especialista en Simulación y Electrónica", html)
+        self.assertIn("Agente de Atención al Cliente y Soporte Online", html)
         self.assertIn("CLASE A", html)
         self.assertIn("Jornada/Turno", html)
         self.assertIn("Turno de tarde", html)

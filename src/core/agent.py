@@ -83,8 +83,8 @@ class JobAgent:
             cabecera = (
                 f"🎯 <b>REPORTE DIARIO DE EMPLEO PERSONALIZADO</b>\n"
                 f"📅 <i>{ahora_str}</i>\n"
-                f"👤 <b>Candidato:</b> Pedro Úbeda Sánchez\n\n"
-                f"Se han detectado <b>{total_n} vacante{'s' if total_n > 1 else ''}</b> con encaje estricto en turno de tarde / tiempo parcial / fin de semana.\n"
+                f"👤 <b>Candidata:</b> Rosa\n\n"
+                f"Se han detectado <b>{total_n} vacante{'s' if total_n > 1 else ''}</b> con encaje estricto en 100% teletrabajo / tiempo parcial tardes / fin de semana.\n"
                 f"────────────────────────\n"
                 f"👇 <i>Navega por las vacantes con los botones interactivos a continuación:</i>"
             )
@@ -99,7 +99,7 @@ class JobAgent:
                 f"✅ <b>Agente de Empleo: Búsqueda Diaria Finalizada</b>\n"
                 f"📅 <i>{ahora_str}</i>\n\n"
                 f"No se han detectado nuevas ofertas con encaje <b>Clase A</b> o <b>Clase B</b> en las últimas 24 horas "
-                f"que cumplan las restricciones horarias y geográficas (Turno de tarde, Tiempo parcial o Fines de semana en Remoto España o Albacete/Hellín).\n\n"
+                f"que cumplan las restricciones de teletrabajo y horario (100% Remoto España en tiempo parcial tardes o fines de semana).\n\n"
                 f"Base de datos SQLite y ofertas.json actualizadas correctamente."
             )
             self.telegram.enviar_mensaje(msg_tranquilidad)
@@ -137,7 +137,7 @@ class JobAgent:
 
                 if texto.startswith("/start") or texto.startswith("/ayuda"):
                     respuesta = (
-                        "👋 <b>Hola Pedro. Soy tu Agente de Búsqueda de Empleo.</b>\n\n"
+                        "👋 <b>Hola Rosa. Soy tu Agente de Búsqueda de Empleo Remoto.</b>\n\n"
                         "Comandos disponibles:\n"
                         "• /ofertas - Explorar todas las ofertas interactivamente (Anterior/Siguiente)\n"
                         "• /resumen - Conteo de ofertas por estado y clase\n"

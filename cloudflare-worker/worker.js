@@ -317,7 +317,7 @@ async function handleCommand(text, chatId, token, env) {
 
   if (t === "/start" || t === "/ayuda" || t === "ayuda" || t === "hola") {
     const msg = 
-      `👋 <b>¡Hola Pedro! Asistente de Empleo activo 24/7.</b>\n\n` +
+      `👋 <b>¡Hola Rosa! Asistente de Empleo Remoto activo 24/7.</b>\n\n` +
       `Comandos disponibles en tiempo real:\n` +
       `• /ofertas — 📋 Explorar todas las ofertas con botones ⬅️ Anterior / Siguiente ➡️\n` +
       `• /resumen — 📊 Estadísticas de la base de datos\n` +
@@ -341,7 +341,7 @@ async function handleCommand(text, chatId, token, env) {
 
     const msg = 
       `📊 <b>ESTADO DE LA BASE DE DATOS</b>\n\n` +
-      `• <b>Total ofertas para Grado Superior:</b> ${total}\n` +
+      `• <b>Total ofertas activas (100% Remoto / Tardes):</b> ${total}\n` +
       `  - 🟢 Clase A (Encaje directo): ${claseA}\n` +
       `  - 🟡 Clase B (Encaje potencial): ${claseB}\n\n` +
       `• <b>Por Estado:</b>\n` +

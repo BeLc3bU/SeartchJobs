@@ -51,7 +51,7 @@ class BotListener:
 
         if texto in ("/start", "/ayuda", "ayuda", "hola"):
             msg = (
-                "👋 <b>¡Hola Pedro! Asistente activo en tiempo real.</b>\n\n"
+                "👋 <b>¡Hola Rosa! Asistente de empleo remoto activo en tiempo real.</b>\n\n"
                 "Comandos disponibles:\n"
                 "• /ofertas — 📋 Ver las mejores ofertas activas con sus enlaces directos\n"
                 "• /resumen — 📊 Estadísticas de ofertas en base de datos\n"

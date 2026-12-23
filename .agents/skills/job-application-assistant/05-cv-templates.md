@@ -1,22 +1,21 @@
-# 05. Directrices de Adaptación Quirúrgica del CV (ATS-Friendly)
+# 05. Directrices de Adaptación Quirúrgica del CV para Rosa (ATS-Friendly)
 
 ## Objetivo
-Generar una versión del currículum de Pedro adaptada específicamente a la vacante objetivo, priorizando las tecnologías y responsabilidades más afines sin alterar fechas, títulos ni inventar experiencia.
+Generar una versión del currículum de Rosa adaptada a la vacante objetivo (Atención al Cliente, Data Entry, Auxiliar Administrativa, Ecommerce o Moderación), priorizando las habilidades, herramientas de ofimática y responsabilidades afines.
 
 ## Reglas de Confección
 
 1. **Estructura Estándar:**
-   - **Encabezado:** Nombre completo, enlaces (web pedroubedasanchez.es, LinkedIn), teléfono, correo, ubicación (Hellín/Albacete).
-   - **Extracto Profesional:** 3-4 líneas sintetizando la combinación de 22 años en sistemas críticos y aviónica con la titulación ASIR y la orientación tecnológica del puesto.
-   - **Competencias Técnicas Clave:** Agrupadas según las requeridas por la oferta (ej. Redes y Servidores, Automatización y Scripting, o Aviónica y Hardware).
-   - **Experiencia Profesional:** Cronológica inversa, enfatizando las funciones relevantes para el puesto en cada bloque.
-   - **Formación y Certificaciones:** ASIR, Informática de Gestión, INCIBE, NATO CRYPTO.
+   - **Encabezado:** Nombre completo (Rosa), datos de contacto, disponibilidad (Teletrabajo 100% / Tardes).
+   - **Extracto Profesional:** 3-4 líneas sintetizando su formación de Bachillerato, soltura en herramientas ofimáticas (Excel, Google Sheets), plataformas de ticketing/soporte y su compromiso con la calidad y la atención al cliente.
+   - **Competencias Clave:** Agrupadas según la vacante (ej. Atención al Cliente y Ticketing, Ofimática y Gestión de Datos, o Gestión de Pedidos y Backoffice).
+   - **Experiencia / Habilidades Aplicadas:** Enfatizando funciones de digitalización, comunicación escrita, resolución de consultas, gestión documental o control de pedidos.
+   - **Formación Reglada:** Bachillerato.
 
 2. **Compatibilidad ATS:**
-   - Formato limpio, sin tablas complejas ni cajas de texto que confundan a los lectores automáticos de RRHH.
-   - Uso de palabras clave técnicas exactas mencionadas en la descripción del empleo.
+   - Formato limpio y estructurado, sin tablas complejas ni gráficos ilegibles por sistemas ATS.
+   - Inclusión de las palabras clave exactas requeridas por la oferta (Zendesk, Excel, Data Entry, resolución de incidencias, etc.).
 
 3. **Formatos Soportados:**
-   - **Markdown (.md):** Fácilmente editable y versionable.
-   - **HTML / PDF:** Generación visual directa con estilos limpios para impresión en PDF desde el navegador.
-   - **LaTeX (`moderncv`):** Para cuando se requiera maquetación tipográfica de alta precisión.
+   - **Markdown (.md):** Versionable y fácilmente editable.
+   - **HTML / PDF:** Estilos minimalistas y elegantes listos para imprimir a PDF.

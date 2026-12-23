@@ -1,3 +1,4 @@
+# src/matching/matcher.py
 import re
 from typing import Dict, Any, Tuple
 from .profile import (
@@ -8,16 +9,36 @@ from .profile import (
 
 class ProfileMatcher:
     """
-    Evalúa y clasifica ofertas según el perfil multidisciplinar de Pedro:
-    - 22 años Ejército del Aire y del Espacio (Cabo Primero).
-    - Grado Superior ASIR / Informática de Gestión / INCIBE Ciberseguridad / NATO CRYPTO.
-    - Aviónica, instrumentación, simuladores de vuelo (C-101, Pilatus).
-    - Sysadmin (Linux, Windows Server, AD, Redes LAN/WAN, Soporte L2/L3).
-    - Desarrollo & Automatización: Python, JavaScript, TypeScript, SQLite, Bash.
-    - Logística de material aeronáutico/militar, almacén técnico, control de calidad y procedimientos.
+    Evalúa y clasifica ofertas según el perfil laboral de Rosa:
+    - 100% Teletrabajo / trabajo desde casa en España.
+    - Formación reglada: Bachillerato / Educación secundaria / FP afín.
+    - Horario: Tiempo parcial por la tarde (vespertino) o fines de semana.
+    - Áreas de interés: Atención al cliente (chat/email/ticketing), Grabación de datos (Data Entry),
+      Auxiliar administrativa / Gestión documental, Ecommerce / Pedidos y Moderación de contenidos.
+    - Habilidades: Ofimática (Excel, Google Sheets, Word), correo, calendarios, Zendesk/ticketing, redacción.
+    - Exclusiones estrictas: Ventas comerciales, llamadas frías, comisiones, autónomo/freelance,
+      jornada completa (40h), turnos exclusivos de mañana y puestos presenciales.
     """
 
     LOCALIDADES_LOCALES = LOCALIDADES_LOCALES
+
+    EXCLUDED_CONDITIONS = [
+        r'\bemisi[oó]n\s+de\s+llamadas?\b',
+        r'\bventa\s+telef[oó]nica\b',
+        r'\bventa\s+fr[íi]a\b',
+        r'\bpuerta\s+fr[íi]a\b',
+        r'\bllamada\s+fr[íi]a\b',
+        r'\bllamadas\s+fr[íi]as\b',
+        r'\ba\s+comisi[oó]n\b',
+        r'\baltas?\s+comisiones?\b',
+        r'\bcomisiones?\s+por\s+ventas?\b',
+        r'\bconcertaci[oó]n\s+de\s+visitas\b',
+        r'\baut[oó]nom\w*',
+        r'\bfreelance\b',
+        r'\bcontrato\s+mercantil\b',
+        r'\br[eé]gimen\s+especial\s+de\s+trabajadores\s+aut[oó]nomos\b',
+        r'\breta\b'
+    ]
 
     def __init__(self):
         self.tech_keywords = TECH_KEYWORDS
@@ -33,41 +54,60 @@ class ProfileMatcher:
         d_lower = descripcion.lower()
         texto_completo = f"{p_lower} {d_lower}"
 
+        # 1. Comprobar profesiones excluidas en el título
         for pat in self.EXCLUDED_PROFESSIONS:
-            if re.search(pat, p_lower):
-                return False, f"Profesión no afín al perfil técnico/ASIR de Pedro ({pat})"
+            m = re.search(pat, p_lower)
+            if m:
+                return False, f"Profesión o puesto no afín al perfil de Rosa ({m.group(0)})"
 
-        admite_fp = any(kw in texto_completo for kw in self.FP_ACCEPTED_KEYWORDS)
+        # 2. Comprobar condiciones excluyentes (comisiones, llamadas frías, autónomo, mercantil)
+        for pat in self.EXCLUDED_CONDITIONS:
+            m = re.search(pat, texto_completo)
+            if m:
+                return False, f"Condición no permitida detectada: {m.group(0)}"
 
+        # 3. Comprobar formación admitida con límites de palabra (evitar falsos positivos como 'eso' en 'procesos')
+        admite_bachiller = any(
+            re.search(r'\b' + re.escape(kw) + r'\b', texto_completo)
+            for kw in self.FP_ACCEPTED_KEYWORDS
+        )
+
+        # 4. Comprobar títulos universitarios superiores en el puesto
         for pat in self.EXCLUDED_DEGREE_TITLES:
-            if re.search(pat, p_lower) and not admite_fp:
-                return False, "Puesto de ingeniería/carrera universitaria superior (no especifica FP Grado Superior)"
+            if re.search(pat, p_lower) and not admite_bachiller:
+                return False, "Puesto de carrera universitaria / ingeniería superior (no contempla Bachillerato)"
 
-        if not admite_fp:
+        # 5. Comprobar exigencia de grado universitario en la descripción
+        if not admite_bachiller:
             for pat in self.MANDATORY_DEGREE_KEYWORDS:
                 if re.search(pat, d_lower):
-                    return False, "Exige titulación universitaria / carrera sin contemplar FP Grado Superior"
+                    return False, "Exige titulación universitaria / carrera superior sin contemplar Bachillerato"
 
-        tiene_ocupacion_diana = any(re.search(pat, p_lower) for pat in self.TARGET_TITLE_KEYWORDS) or admite_fp
+        # 6. Comprobar alineación con los puestos objetivo
+        tiene_ocupacion_diana = any(re.search(pat, p_lower) for pat in self.TARGET_TITLE_KEYWORDS) or admite_bachiller
         if not tiene_ocupacion_diana:
-            return False, "Puesto no alineado con las áreas técnicas/operativas de FP Grado Superior de Pedro"
+            return False, "Puesto no alineado con las áreas de atención al cliente, administración, data entry o soporte"
 
-        return True, "Compatible con FP Grado Superior"
+        return True, "Compatible con formación de Bachillerato"
 
     def _es_remoto_espana(self, texto: str, ubicacion: str, modalidad: str) -> bool:
         t_completo = f"{texto} {ubicacion} {modalidad}".lower()
-        
-        if "100% presencial" in t_completo or "presencial en madrid" in t_completo or "presencial en barcelona" in t_completo:
+        m_lower = (modalidad or "").lower()
+
+        if "100% presencial" in t_completo or "presencial en" in t_completo:
+            return False
+        if m_lower == "presencial" and not any(r in t_completo for r in ["teletrabajo", "remoto", "desde casa"]):
             return False
 
         remoto_terms = [
             "remoto", "teletrabajo", "100% remoto", "remoto 100%", "full remote",
             "remote from spain", "remote in spain", "remote (spain)", "spain remote",
-            "desde casa", "trabajo a distancia", "distancia", "cualquier lugar de españa"
+            "desde casa", "trabajo a distancia", "a distancia", "distancia",
+            "cualquier lugar de españa"
         ]
         if any(term in t_completo for term in remoto_terms):
             return True
-        if modalidad.upper() == "REMOTO":
+        if m_lower in ["remoto", "teletrabajo"]:
             return True
         return False
 
@@ -177,13 +217,6 @@ class ProfileMatcher:
         requiere_verificar = es_tiempo_parcial and not (es_turno_tarde or es_fin_de_semana)
         return True, motivo, requiere_verificar
 
-    def _es_local_tarde(self, texto: str, ubicacion: str, horario: str) -> Tuple[bool, str]:
-        t_completo = f"{texto} {ubicacion} {horario}".lower()
-        es_local = any(loc in t_completo for loc in self.LOCALIDADES_LOCALES)
-        if not es_local:
-            return False, "Ubicación presencial fuera de Hellín o Albacete"
-        return True, "Presencial/Híbrido en Albacete/Hellín"
-
     def _es_idioma_espanol(self, texto: str) -> bool:
         if not texto:
             return False
@@ -195,7 +228,8 @@ class ProfileMatcher:
             "equipo", "nuestro", "nuestra", "buscamos", "ofrecemos", "desarrollo",
             "proyecto", "años", "año", "salario", "soporte", "sistemas", "horario",
             "titulación", "sector", "perfil", "remoto", "teletrabajo", "gestión",
-            "técnico", "tecnico", "administrador", "mantenimiento"
+            "técnico", "tecnico", "administrador", "mantenimiento", "cliente",
+            "clientes", "atención", "atencion", "datos", "pedidos", "usuario", "usuarios"
         }
         palabras_en = {
             "the", "and", "with", "for", "our", "you", "your", "we", "looking",
@@ -234,24 +268,22 @@ class ProfileMatcher:
                 "requisitos_verificar": []
             }
 
-        # 1. FILTRO DE TITULACIÓN Y PUESTO ACORDE A GRADO SUPERIOR
+        # 1. FILTRO DE TITULACIÓN Y PUESTO ACORDE A BACHILLERATO / PERFIL DE ROSA
         es_titulacion_ok, motivo_titulacion = self._es_titulacion_compatible(puesto, descripcion)
         if not es_titulacion_ok:
             return {
                 "clasificacion": "C",
-                "motivo": f"Descartada: {motivo_titulacion} (filtro: acorde a FP Grado Superior).",
+                "motivo": f"Descartada: {motivo_titulacion} (filtro: acorde a Bachillerato).",
                 "requisitos_cumple": [],
                 "requisitos_verificar": []
             }
 
-        # 2. FILTRO ESTRICTO DE MODALIDAD / UBICACIÓN GEOGRÁFICA
+        # 2. FILTRO ESTRICTO DE MODALIDAD (100% TELETRABAJO / DESDE CASA)
         es_remoto = self._es_remoto_espana(texto_analisis, ubicacion, modalidad)
-        es_local, motivo_local = self._es_local_tarde(texto_analisis, ubicacion, horario)
-
-        if not es_remoto and not es_local:
+        if not es_remoto:
             return {
                 "clasificacion": "C",
-                "motivo": f"Descartada por restricciones de ubicación: {motivo_local}",
+                "motivo": "Descartada: Exclusivamente trabajo 100% desde casa / teletrabajo (filtro estricto: descartadas ofertas presenciales).",
                 "requisitos_cumple": [],
                 "requisitos_verificar": []
             }
@@ -268,31 +300,28 @@ class ProfileMatcher:
                 "requisitos_verificar": []
             }
 
-        # 4. EVALUACIÓN DE COMPETENCIAS TÉCNICAS Y OPERATIVAS
+        # 4. EVALUACIÓN DE COMPETENCIAS Y ÁREAS DE INTERÉS
         cumple = []
         puntos_fuertes = set()
 
         for area, kw_list in self.tech_keywords.items():
             coincidencias = [kw for kw in kw_list if re.search(r'\b' + re.escape(kw) + r'\b', texto_analisis)]
             if coincidencias:
-                if area == "sistemas_redes":
-                    puntos_fuertes.add("Sistemas / Redes / ASIR")
-                    cumple.append(f"Administración de sistemas y redes: {', '.join(coincidencias[:4])}")
-                elif area == "avionica_electronica":
-                    puntos_fuertes.add("Aviónica / Electrónica / Simulación")
-                    cumple.append(f"Aviónica, hardware y sistemas críticos: {', '.join(coincidencias[:4])}")
-                elif area == "desarrollo_automatizacion":
-                    puntos_fuertes.add("Desarrollo / Automatización")
-                    cumple.append(f"Automatización y scripting: {', '.join(coincidencias[:4])}")
-                elif area == "logistica_calidad":
-                    puntos_fuertes.add("Logística / Calidad / Procedimientos")
-                    cumple.append(f"Gestión de material, almacén y control de calidad: {', '.join(coincidencias[:4])}")
-                elif area == "administracion_contabilidad":
-                    puntos_fuertes.add("Administración / Gestión / Contabilidad")
-                    cumple.append(f"Gestión administrativa, contable y documental: {', '.join(coincidencias[:4])}")
-                elif area == "ciberseguridad":
-                    puntos_fuertes.add("Ciberseguridad")
-                    cumple.append(f"Ciberseguridad y protección de sistemas: {', '.join(coincidencias[:4])}")
+                if area == "atencion_soporte":
+                    puntos_fuertes.add("Atención al Cliente / Soporte")
+                    cumple.append(f"Atención al cliente y soporte a usuarios: {', '.join(coincidencias[:4])}")
+                elif area == "data_entry_grabacion":
+                    puntos_fuertes.add("Grabación de Datos / Data Entry")
+                    cumple.append(f"Grabación de datos y digitalización: {', '.join(coincidencias[:4])}")
+                elif area == "administracion_gestion":
+                    puntos_fuertes.add("Administración / Gestión Documental")
+                    cumple.append(f"Gestión administrativa y ofimática: {', '.join(coincidencias[:4])}")
+                elif area == "ecommerce_marketplaces":
+                    puntos_fuertes.add("Ecommerce / Pedidos")
+                    cumple.append(f"Gestión de pedidos y atención ecommerce: {', '.join(coincidencias[:4])}")
+                elif area == "moderacion_calidad":
+                    puntos_fuertes.add("Moderación de Contenidos / Calidad")
+                    cumple.append(f"Moderación y control de calidad de contenidos: {', '.join(coincidencias[:4])}")
 
         verificar = []
         for kw, desc in self.verificar_keywords:
@@ -305,16 +334,15 @@ class ProfileMatcher:
         if not puntos_fuertes:
             return {
                 "clasificacion": "C",
-                "motivo": "No presenta afinidad técnica ni operativa suficiente con las áreas de especialización de Pedro.",
+                "motivo": "No presenta afinidad con las áreas de atención al cliente, administración, data entry o soporte de Rosa.",
                 "requisitos_cumple": [],
                 "requisitos_verificar": []
             }
 
-        mod_desc = "Teletrabajo 100% compatible" if es_remoto else "Posición local en Hellín/Albacete"
         det_horario = f" Horario: {motivo_horario}." if motivo_horario else ""
-        motivo = f"{mod_desc}.{det_horario} Oportunidad sólida en {' + '.join(puntos_fuertes)} donde tu bagaje de 22 años en sistemas críticos y disciplina operativa aporta diferenciación inmediata."
+        motivo = f"Teletrabajo 100% desde casa.{det_horario} Oportunidad sólida para Rosa en {' + '.join(puntos_fuertes)} con encaje en soporte, gestión y ofimática."
 
-        if len(verificar) > 0 or ("Aviónica" in puntos_fuertes and "easa" in texto_analisis):
+        if len(verificar) > 0:
             clasificacion = "B"
         else:
             clasificacion = "A"

@@ -1,34 +1,40 @@
-# 04. Matriz de Evaluación de Ofertas y Reglas de Veto
+# 04. Matriz de Evaluación de Ofertas y Reglas de Veto (Perfil Rosa)
 
-El sistema evalúa el encaje de una vacante evaluando 5 dimensiones y aplicando reglas de veto terminantes.
-
----
-
-## 🚫 Reglas de Veto Innegociables (Dealbreakers)
-
-Cualquiera de estas condiciones descarta la oferta inmediatamente como **Clase C**:
-
-1. **Ubicación No Compatible:**
-   - Si es presencial o híbrido fuera de Albacete capital o Hellín (ej. Madrid, Barcelona, Valencia, etc.) sin opción 100% remota.
-2. **Jornada Completa Presencial / Horario Incompatible:**
-   - Puestos presenciales en jornada completa (40h), jornada partida o turno fijo de mañana.
-   - Solo se aceptan puestos en **turno de tarde**, **fines de semana** o **tiempo parcial compatible**, o **100% teletrabajo**.
-3. **Puestos No Técnicos / Titulación No Compatible:**
-   - Ofertas que exijan estrictamente titulación universitaria o ingeniería superior y descarten expresamente FP Grado Superior.
-   - Ofertas en sectores no afines (médico, legal, comercial puro, obra civil, hostelería).
-4. **Idioma Extranjero:**
-   - Ofertas redactadas íntegramente en inglés u otro idioma sin contexto en español.
+El sistema evalúa el encaje de una vacante aplicando reglas de veto terminantes y clasificando las ofertas en Clase A, B o C.
 
 ---
 
-## 📊 Las 5 Dimensiones de Evaluación
+## 🚫 Reglas de Veto Innegociables (Dealbreakers - Clase C)
 
-Para vacantes que superan el filtro previo, se evalúa:
+Cualquiera de estas condiciones descarta la oferta inmediatamente sin notificar:
 
-1. **Encaje Técnico (30%):** Coincidencia con ASIR, Linux, Windows Server, redes TCP/IP, Proxmox/VMware, aviónica, hardware, Python/scripting, ciberseguridad.
-2. **Nivel de Experiencia (25%):** Valoración de los 22 años de experiencia operativa en sistemas críticos frente a la antigüedad exigida.
-3. **Logística y Horario (20%):** Máxima puntuación para 100% teletrabajo o local Albacete en turno de tarde.
-4. **Viabilidad de Certificaciones (15%):**
-   - Sin certificaciones excluyentes pendientes -> **Clase A**.
-   - Con certificaciones civiles específicas a validar (EASA, CCNA, ITIL) -> **Clase B**.
-5. **Cultura y Estabilidad (10%):** Empresas consolidadas, proyectos tecnológicos o industriales con procedimientos estructurados.
+1. **Ubicación / Modalidad No Remota:**
+   - Ofertas que requieran presencialidad o modalidad híbrida obligatoria (filtro estricto: 100% teletrabajo / desde casa en España).
+2. **Horario Incompatible:**
+   - Ofertas a jornada completa (40 horas semanales).
+   - Turnos exclusivos de mañana (ej. 08:00 a 15:00) o turnos partidos.
+   - Puestos donde no se especifique turno de tarde, fin de semana o tiempo parcial.
+3. **Condiciones Laborales Excluidas:**
+   - Ofertas comerciales agresivas: ventas a comisión pura, captación comercial, emisión de llamadas a puerta fría o concertación de visitas.
+   - Contratos mercantiles, freelance o exigencia de alta como autónomo (RETA).
+4. **Titulación Superior Obligatoria:**
+   - Ofertas que exijan estrictamente titulación universitaria (grado, licenciatura o ingeniería) y no contemplen Bachillerato o equivalente.
+5. **Idioma Extranjero:**
+   - Ofertas redactadas en inglés u otro idioma sin texto en español.
+
+---
+
+## 📊 Dimensiones de Evaluación y Clasificación
+
+Para vacantes que superan las reglas de veto:
+
+1. **Afinidad con las Áreas Objetivo:**
+   - **Atención al Cliente / Soporte:** Chat, email, ticketing (Zendesk, Freshdesk), resolución de incidencias.
+   - **Grabación de Datos (Data Entry):** Digitalización, transcripción, entrada de datos en Excel / Google Sheets.
+   - **Auxiliar Administrativa:** Facturación básica, albaranes, archivo documental, tramitación y ofimática.
+   - **Ecommerce / Pedidos:** Atención postventa, gestión de envíos e incidencias de pedidos.
+   - **Moderación de Contenidos:** Revisión, control de calidad y validación de contenidos digitales.
+2. **Clasificación Tipada:**
+   - **Clase A (Encaje Directo):** Puesto 100% remoto, horario confirmado de tarde o fin de semana, compatible con Bachillerato y sin requisitos pendientes. Se notifica a Telegram.
+   - **Clase B (Encaje a Validar):** Puesto que encaja en tareas y teletrabajo pero requiere verificar horario vespertino (tiempo parcial genérico) o verificar nivel de inglés / software específico. Se notifica indicando qué verificar.
+   - **Clase C (Descarte):** Incumple alguna regla de veto o no presenta afinidad con las áreas objetivo. Se almacena en la base de datos pero está terminantemente prohibido notificar.

@@ -8,13 +8,13 @@ from .base import BaseConnector, HTTP_HEADERS, logger
 from ..matching.normalizer import generar_hash, limpiar_html
 
 class InfoJobsConnector(BaseConnector):
-    """Conector para InfoJobs (Albacete, Teletrabajo, Tiempo Parcial y Fines de Semana)."""
+    """Conector para InfoJobs (Teletrabajo 100%, Tiempo Parcial, Tardes y Atención/Soporte/Datos)."""
     URLS = [
-        ("InfoJobs Albacete Parcial/Tardes", "https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword=parcial&provinceIds=3"),
         ("InfoJobs Teletrabajo Parcial", "https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword=parcial&teleworkingIds=2"),
         ("InfoJobs Teletrabajo Tardes", "https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword=tarde&teleworkingIds=2"),
         ("InfoJobs Teletrabajo Fines de Semana", "https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword=fin+de+semana&teleworkingIds=2"),
-        ("InfoJobs Teletrabajo Sistemas Parcial", "https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword=sistemas&workdayIds=2&teleworkingIds=2"),
+        ("InfoJobs Teletrabajo Atencion al Cliente", "https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword=atencion+al+cliente&teleworkingIds=2"),
+        ("InfoJobs Teletrabajo Grabacion Datos", "https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword=datos&teleworkingIds=2"),
     ]
     RSS_URL = "https://www.infojobs.net/trabajos.rss"
 

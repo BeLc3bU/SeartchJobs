@@ -1,37 +1,51 @@
-# 01. Perfil del Candidato: Pedro Úbeda Sánchez
+# 01. Perfil de la Candidata: Rosa
 
-- **Nombre:** Pedro Úbeda Sánchez
-- **Sitio Web:** [pedroubedasanchez.es](https://pedroubedasanchez.es)
-- **Ubicación de Referencia:** Hellín / Albacete (Castilla-La Mancha, España)
-- **Disponibilidad:** 
-  - Teletrabajo / Remoto 100% desde España (horario flexible o compatible).
-  - Presencial o Híbrido: Exclusivamente en Hellín o Albacete en turno de tarde / fin de semana.
-
----
-
-## 🎖️ Trayectoria Militar y Operativa (22 años continuos)
-- **Rango:** Cabo Primero del Ejército del Aire y del Espacio.
-- **Especialidad:** Sistemas de aviónica, instrumentación, simuladores de vuelo (sistemas C-101 y Pilatus) y bancos de pruebas.
-- **Responsabilidades:**
-  - Diagnóstico, mantenimiento preventivo y correctivo, calibración de equipos críticos de vuelo.
-  - Gestión de almacén técnico aeronáutico, control de repuestos, trazabilidad y control de calidad bajo rigurosa normativa militar.
-  - Condecoraciones: Cruz del Mérito Aeronáutico y Cruz a la Constancia en el Servicio.
+- **Nombre:** Rosa
+- **Ubicación:** España
+- **Disponibilidad y Modalidad:**
+  - **100% Teletrabajo / Trabajo desde casa** en España.
+  - **Horario:** Tiempo parcial por la tarde (media jornada vespertina / tardes) o fines de semana.
+  - **Restricción estricta:** No disponible para jornada completa (40h), turnos exclusivos de mañana ni puestos presenciales.
 
 ---
 
-## 🎓 Formación Académica y Certificaciones
-1. **Grado Superior ASIR** (Administración de Sistemas Informáticos en Red).
-2. **Técnico Especialista en Informática de Gestión** (FP II).
-3. **Ciberseguridad:** INCIBE (Instituto Nacional de Ciberseguridad).
-4. **Seguridad Crítica:** Curso Especializado NATO HPS CRYPTO.
+## 🎓 Formación Académica
+- **Titulación Reglada:** Bachillerato.
 
 ---
 
-## 💻 Competencias Técnicas Clave
-- **Sistemas Operativos:** Linux (Debian, Ubuntu, RedHat/CentOS/Rocky), Windows Server, Active Directory, LDAP, Group Policies.
-- **Redes & Comunicaciones:** TCP/IP, enrutamiento, switching (Cisco, MikroTik), VLANs, VPNs (WireGuard, OpenVPN), Firewalls, DNS, DHCP.
-- **Virtualización:** VMware vSphere/ESXi, Proxmox VE, Hyper-V.
-- **Soporte & Helpdesk:** Soporte técnico L2 / L3, gestión de incidencias, microinformática corporativa.
-- **Desarrollo & Automatización:** Python, Bash scripting, JavaScript, TypeScript, React, SQL (SQLite, PostgreSQL, MySQL), Git.
-- **Hardware & Aviónica:** Soldadura de precisión, instrumentación, osciloscopios, multímetros, bancos de prueba y simuladores.
-- **Logística & Procedimientos:** Gestión de stocks técnicos, auditorías de calidad ISO 9001/procedimientos militares, redacción de manuales técnicos.
+## 💻 Competencias y Habilidades Clave
+
+### 1. Atención al Cliente & Soporte Digital
+- Soporte a usuarios y clientes a través de canales digitales: chat en vivo, correo electrónico y sistemas de tickets.
+- Plataformas de ticketing y CRM (Zendesk, Freshdesk, herramientas web de atención).
+- Empatía, resolución de consultas, gestión de quejas e incidencias con trato cercano y profesional.
+
+### 2. Grabación y Procesamiento de Datos (Data Entry)
+- Entrada de datos rápida, precisa y con bajo índice de error.
+- Transcripción y digitalización de documentos.
+- Verificación, limpieza y validación de registros en bases de datos y hojas de cálculo.
+- Soltura y velocidad en mecanografía.
+
+### 3. Auxiliar Administrativa & Gestión Documental
+- Manejo avanzado de ofimática: **Excel**, **Google Sheets**, **Word**, Google Docs.
+- Facturación básica, gestión y conciliación de albaranes, archivo digital y clasificación documental.
+- Gestión de correo electrónico corporativo, agendas y calendarios compartidos.
+- Tareas de backoffice y tramitación de expedientes o pedidos.
+
+### 4. Ecommerce & Gestión de Pedidos
+- Atención postventa en tiendas online y marketplaces (gestión de incidencias de envío, pedidos y devoluciones).
+- Seguimiento de estados de envíos con empresas de mensajería y actualización de clientes.
+
+### 5. Moderación de Contenidos & Calidad
+- Revisión, clasificación y moderación de textos, comentarios o archivos multimedia siguiendo directrices y políticas de comunidad.
+- Control de calidad en la entrada de datos y detección de anomalías.
+
+---
+
+## 🚫 Criterios de Exclusión Inviolables
+- **Descartar:** Ventas comerciales, comisiones puras, llamadas frías (puerta fría / telemarketing agresivo de emisión).
+- **Descartar:** Contratos de autónomos / freelance / mercantiles (solo cuenta ajena).
+- **Descartar:** Trabajo presencial u obligatorio en oficina.
+- **Descartar:** Jornada completa (40h) y turnos matinales exclusivos.
+- **Descartar:** Ofertas en inglés u otros idiomas extranjeros.

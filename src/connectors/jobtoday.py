@@ -7,14 +7,14 @@ from .base import BaseConnector, HTTP_HEADERS, logger
 from ..matching.normalizer import generar_hash, limpiar_html, formatear_salario
 
 class JobTodayConnector(BaseConnector):
-    """Conector para Job Today (Albacete, Teletrabajo y puestos en tiempo parcial / tardes / fin de semana)."""
+    """Conector para Job Today (Teletrabajo y puestos en tiempo parcial / tardes / fin de semana / atención al cliente)."""
     URLS = [
-        ("Job Today Albacete", "https://jobtoday.com/es/trabajos-albacete"),
-        ("Job Today Albacete Parcial", "https://jobtoday.com/es/trabajos-albacete?q=media+jornada"),
         ("Job Today Teletrabajo", "https://jobtoday.com/es/trabajos-teletrabajo"),
         ("Job Today Teletrabajo Parcial", "https://jobtoday.com/es/trabajos-teletrabajo?q=media+jornada"),
         ("Job Today Teletrabajo Fines de Semana", "https://jobtoday.com/es/trabajos-teletrabajo?q=fin+de+semana"),
         ("Job Today Teletrabajo Tardes", "https://jobtoday.com/es/trabajos-teletrabajo?q=tardes"),
+        ("Job Today Teletrabajo Atencion Cliente", "https://jobtoday.com/es/trabajos-teletrabajo?q=atencion+al+cliente"),
+        ("Job Today Teletrabajo Datos", "https://jobtoday.com/es/trabajos-teletrabajo?q=datos"),
         ("Job Today Media Jornada", "https://jobtoday.com/es/trabajos?q=media+jornada"),
         ("Job Today Tardes", "https://jobtoday.com/es/trabajos?q=tardes"),
     ]

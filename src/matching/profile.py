@@ -1,71 +1,99 @@
 # src/matching/profile.py
+"""
+Definición de perfiles, competencias, exclusiones y criterios de filtrado.
+Configurado para el perfil de Rosa:
+- 100% Teletrabajo / Desde casa (España).
+- Formación reglada: Bachillerato / Educación secundaria / FP afín.
+- Horario: Tiempo parcial por la tarde (vespertino) o fines de semana.
+- Áreas: Atención al cliente (chat/email/ticketing), Grabación de datos (Data Entry),
+  Auxiliar administrativa / Gestión documental, Ecommerce / Pedidos y Moderación de contenidos.
+- Exclusiones estrictas: Ventas comerciales, llamadas frías, comisiones, autónomo/freelance,
+  jornada completa (40h), turnos exclusivos de mañana y puestos presenciales.
+"""
+
 import re
 
 LOCALIDADES_LOCALES = ["albacete", "hellin", "hellín", "chinchilla", "la gineta"]
 
 TECH_KEYWORDS = {
-    "sistemas_redes": [
-        "linux", "debian", "ubuntu", "redhat", "centos", "rocky", "windows server",
-        "active directory", "ldap", "redes", "lan", "wan", "routing", "switching",
-        "vlan", "firewall", "vpn", "tcp/ip", "dns", "dhcp", "cisco", "mikrotik",
-        "soporte tecnico", "soporte técnico", "soporte informatico", "soporte informático",
-        "helpdesk", "soporte l2", "soporte l3", "soporte a usuarios", "soporte it",
-        "it support", "sysadmin", "administrador de sistemas", "asir", "virtualizacion",
-        "vmware", "vsphere", "proxmox", "hyper-v", "microinformatica", "microinformática"
+    "atencion_soporte": [
+        "atencion al cliente", "atención al cliente", "soporte al usuario", "soporte a usuarios",
+        "helpdesk", "ticketing", "zendesk", "freshdesk", "chat", "email", "correo",
+        "resolucion de incidencias", "resolución de incidencias", "postventa", "post-venta",
+        "atencion al usuario", "atención al usuario", "recepcion de llamadas", "recepción de llamadas",
+        "atencion telefonica", "atención telefónica", "crm", "soporte", "atencion a clientes",
+        "atención a clientes", "servicio al cliente", "atencion de consultas", "atención de consultas",
+        "atencion online", "atención online", "soporte web", "soporte tecnico basico",
+        "soporte técnico básico", "agente de soporte"
     ],
-    "avionica_electronica": [
-        "avionica", "aviónica", "aeronautica", "aeronáutica", "simulador", "simuladores",
-        "electronica", "electrónica", "hardware", "calibracion", "calibración",
-        "banco de pruebas", "mantenimiento electronico", "mantenimiento electrónico",
-        "instrumentacion", "instrumentación", "soldadura", "pcb", "osciloscopio",
-        "multimetro", "multímetro", "c-101", "pilatus", "defensa", "militar"
+    "data_entry_grabacion": [
+        "data entry", "grabacion de datos", "grabación de datos", "grabador de datos",
+        "grabadora de datos", "digitador", "digitadora", "transcriptor", "transcriptora",
+        "transcripcion", "transcripción", "procesamiento de datos", "entrada de datos",
+        "mecanografia", "mecanografía", "tratamiento de datos", "digitalizacion", "digitalización",
+        "registro de datos", "verificacion de datos", "verificación de datos", "carga de datos"
     ],
-    "desarrollo_automatizacion": [
-        "python", "bash", "shell script", "powershell", "scripting", "automatizacion",
-        "automatización", "sql", "sqlite", "javascript", "typescript", "react",
-        "api rest", "git", "scraping", "ci/cd", "ansible"
+    "administracion_gestion": [
+        "auxiliar administrativo", "auxiliar administrativa", "administrativo", "administrativa",
+        "gestion documental", "gestión documental", "facturacion", "facturación", "albaranes",
+        "archivo", "tramitacion", "tramitación", "backoffice", "back office", "excel",
+        "google sheets", "word", "ofimatica", "ofimática", "gestion de pedidos",
+        "gestión de pedidos", "recepcion documental", "recepción documental", "hojas de calculo",
+        "hojas de cálculo", "google workspace", "office 365"
     ],
-    "logistica_calidad": [
-        "almacen", "almacén", "logistica", "logística", "repuestos", "stock",
-        "inventario", "compras tecnicas", "compras técnicas", "control de calidad",
-        "gestion de calidad", "calidad iso", "iso 9001", "normativa aeronautica",
-        "normativa militar", "gestion de material", "gestión de material"
+    "ecommerce_marketplaces": [
+        "ecommerce", "e-commerce", "tienda online", "marketplace", "marketplaces", "amazon",
+        "shopify", "pedidos", "atencion postventa", "atención postventa", "devoluciones",
+        "incidencias de envio", "incidencias de envío", "envios", "envíos", "seguimiento de pedidos",
+        "catalogo online", "catálogo online"
     ],
-    "administracion_contabilidad": [
-        "administrativo", "administrativa", "administracion", "administración",
-        "contable", "contabilidad", "facturacion", "facturación", "asientos contables",
-        "conciliacion bancaria", "conciliación bancaria", "gestion de albaranes",
-        "gestion documental", "gestión documental", "archivo", "erp", "sap",
-        "excel", "backoffice", "back office", "auxiliar administrativo",
-        "auxiliar administrativa", "gestion de cobros", "tramitacion", "tramitación"
-    ],
-    "ciberseguridad": [
-        "ciberseguridad", "seguridad informatica", "seguridad de la informacion",
-        "incibe", "soc", "siem", "criptografia", "hardening", "iso 27001", "ens"
+    "moderacion_calidad": [
+        "moderacion", "moderación", "moderador", "moderadora", "moderador de contenido",
+        "moderacion de contenidos", "moderación de contenidos", "control de calidad",
+        "revision de datos", "revisión de datos", "validacion de datos", "validación de datos",
+        "etiquetado de datos", "calidad de datos", "revision de textos", "revisión de textos",
+        "revisión de contenidos", "revision de contenidos", "filtro de contenidos"
     ]
 }
 
 EXCLUDED_PROFESSIONS = [
+    # Medicina / Salud / Odontología
     r'\bortodonc\w*', r'\bdent\w*', r'\bodont[oó]log\w*', r'\bm[eé]dic\w*', r'\benferm\w*',
     r'\bveterinar\w*', r'\bfarmac[eé]ut\w*', r'\bfisioterap\w*', r'\bpsic[oó]log\w*',
+    # Legal / Abogacía
     r'\babogad\w*', r'\bletrad\w*', r'\bjur[ií]dic\w*',
+    # Hostelería / Turismo físico
     r'\bviajes?\b', r'\bhotel\w*', r'\bhosteler\w*', r'\bcamarer\w*', r'\bcocin\w*',
     r'\bcrupier\b', r'\bcasino\b', r'\binmobiliar\w*',
+    # Construcción / Obra
     r'\bobra civil\b', r'\bjefe de obra\b', r'\bjefa de obra\b',
-    r'\bcomercial\b', r'\bventas?\b', r'\baccount manager\b', r'\bvendedor\w*', r'\bteleoperador\w*'
+    # Ventas comerciales, captación agresiva, llamadas frías y comisiones puras
+    r'\bcomercial\b', r'\bventas?\b', r'\baccount manager\b', r'\bvendedor\w*',
+    r'\bteleoperador\w*\s+comercial\w*', r'\bemisi[oó]n\s+de\s+llamadas?\b',
+    r'\bventa\s+telef[oó]nica\b', r'\bcaptaci[oó]n\b', r'\bprospecci[oó]n\b',
+    r'\bcomisiones?\b', r'\ba\s+comisi[oó]n\b', r'\bpuerta\s+fr[íi]a\b',
+    r'\bllamada\s+fr[íi]a\b', r'\bconcertador\w*\b', r'\bconcertaci[oó]n\s+de\s+visitas\b',
+    r'\bventa\s+activa\b', r'\bvender\b',
+    # Contrato mercantil / Autónomos / Freelance
+    r'\baut[oó]nom\w*', r'\bfreelance\b', r'\bmercantil\b', r'\bcontrato\s+mercantil\b',
+    r'\br[eé]gimen\s+especial\s+de\s+trabajadores\s+aut[oó]nomos\b', r'\breta\b'
 ]
 
 EXCLUDED_DEGREE_TITLES = [
     r'\bingeniero\b', r'\bingeniera\b', r'\bingenier[íi]a\b',
     r'\barquitecto\b', r'\barquitecta\b',
     r'\bcivil\b', r'\bclimat\w*', r'\bambiental\b', r'\bqu[íi]mic\w*',
-    r'\bagr[oó]nom\w*', r'\bagr[ií]col\w*', r'\bge[oó]log\w*'
+    r'\bagr[oó]nom\w*', r'\bagr[ií]col\w*', r'\bge[oó]log\w*',
+    r'\blicenciad\w*', r'\blicenciatura\b'
 ]
 
 FP_ACCEPTED_KEYWORDS = [
-    'grado superior', 'ciclo formativo', 'fp ii', 'fp 2', 'fp',
-    'formación profesional', 'formacion profesional', 'técnico superior', 'tecnico superior',
-    'cfgs', 'asir', 'dam', 'daw', 'o experiencia equivalente'
+    'bachiller', 'bachillerato', 'educación secundaria', 'educacion secundaria', 'eso',
+    'secundaria', 'enseñanza secundaria', 'ensenanza secundaria',
+    'grado medio', 'grado superior', 'ciclo formativo', 'fp ii', 'fp 2', 'fp i', 'fp 1', 'fp',
+    'formación profesional', 'formacion profesional', 'técnico', 'tecnico',
+    'sin estudios', 'sin experiencia requerida', 'no se requiere titulacion',
+    'no se requiere titulación', 'no requerida', 'no requeridos', 'o experiencia equivalente'
 ]
 
 MANDATORY_DEGREE_KEYWORDS = [
@@ -81,29 +109,29 @@ MANDATORY_DEGREE_KEYWORDS = [
 ]
 
 TARGET_TITLE_KEYWORDS = [
-    # Sistemas / Redes / Informática
-    r'sistemas?', r'redes?', r'sysadmin', r'linux', r'windows', r'soporte', r'helpdesk',
-    r'inform[aá]tic\w*', r'asir', r'ciberseguridad', r'seguridad', r'devops', r'cloud',
-    r'virtualizaci[oó]n', r'microinform[aá]tic\w*', r'operador', r't[eé]cnic\w*',
-    # Aviónica / Electrónica / Hardware / Simulación
-    r'avi[oó]nic\w*', r'electr[oó]nic\w*', r'hardware', r'simulador\w*', r'calibraci[oó]n',
-    r'instrumentaci[oó]n', r'aeron[aá]utic\w*', r'mantenimiento', r'soldadura', r'defensa',
-    # Automatización / Scripting
-    r'python', r'automatizaci[oó]n', r'scripting', r'programador\w*', r'desarrollador\w*',
-    # Logística técnica / Almacén / Calidad
-    r'almac[eé]n', r'log[ií]stic\w*', r'repuestos?', r'stock', r'inventario', r'material',
-    # Administración / Gestión documental
-    r'administrativ\w*', r'facturaci[oó]n', r'gesti[oó]n documental', r'backoffice', r'archivo', r'tramitaci[oó]n'
+    # Atención al cliente / Soporte / Chat / Helpdesk
+    r'atenci[oó]n', r'soporte', r'helpdesk', r'chat', r'email', r'correo',
+    r'ticketing', r'postventa', r'post-venta', r'agente', r'teleoperador\w*',
+    r'servicio al cliente', r'asistente', r'consultas',
+    # Data Entry / Grabación de datos / Digitalización
+    r'data entry', r'grabaci[oó]n\s+de\s+datos', r'grabador\w*', r'digitador\w*',
+    r'transcriptor\w*', r'entrada\s+de\s+datos', r'digitalizaci[oó]n',
+    # Administración / Gestión documental / Backoffice
+    r'auxiliar\s+administrativ\w*', r'administrativ\w*', r'gesti[oó]n\s+documental',
+    r'backoffice', r'back\s+office', r'tramitaci[oó]n', r'facturaci[oó]n', r'archivo',
+    r'recepci[oó]n', r'ofim[aá]tica',
+    # Ecommerce / Pedidos / Marketplaces
+    r'ecommerce', r'e-commerce', r'tienda online', r'pedidos', r'devoluciones',
+    # Moderación de contenidos / Control de calidad
+    r'moderaci[oó]n', r'moderador\w*', r'control de calidad', r'calidad de datos',
+    r'revisi[oó]n de contenidos', r'revisi[oó]n de datos'
 ]
 
 VERIFICAR_KEYWORDS = [
-    ("easa", "Verificar requisito de licencia/normativa civil aeronáutica EASA (Parte 66 / Parte 145) frente a experiencia militar"),
-    ("ccna", "Verificar exigencia de certificación oficial Cisco CCNA"),
-    ("ccnp", "Verificar nivel avanzado Cisco CCNP"),
-    ("aws", "Verificar certificación específica AWS Cloud"),
-    ("azure", "Verificar certificación específica Microsoft Azure"),
-    ("itil", "Verificar certificación en marco ITIL"),
-    ("ingles", "Verificar nivel de inglés requerido (B2/C1) para operativa diaria"),
-    ("b2", "Verificar nivel de inglés formal B2"),
-    ("c1", "Verificar nivel de inglés formal C1")
+    ("ingles", "Verificar si la oferta exige nivel de inglés alto para operativa diaria"),
+    ("inglés", "Verificar si la oferta exige nivel de inglés alto para operativa diaria"),
+    ("b2", "Verificar exigencia de certificación formal de inglés nivel B2"),
+    ("c1", "Verificar exigencia de certificación formal de inglés nivel C1"),
+    ("salesforce", "Verificar si requiere experiencia previa en CRM Salesforce"),
+    ("sap", "Verificar requisito de experiencia previa en ERP SAP")
 ]

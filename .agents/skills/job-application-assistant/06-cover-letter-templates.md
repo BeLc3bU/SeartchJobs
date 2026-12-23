@@ -1,8 +1,8 @@
-# 06. Estructura de Cartas de Presentación Personalizadas
+# 06. Estructura de Cartas de Presentación Personalizadas para Rosa
 
-## Filosofía: Forward-Looking (Visión de Futuro)
+## Filosofía: Forward-Looking (Visión de Futuro y Valor Aportado)
 La carta no es una mera repetición del currículum. Su propósito es responder a una sola pregunta del reclutador:
-> *"¿Por qué la experiencia y disciplina de Pedro resuelven exactamente los desafíos de este puesto?"*
+> *"¿Por qué la dedicación, rigor con los datos y habilidades de atención de Rosa resuelven exactamente las necesidades de este puesto remoto?"*
 
 ---
 
@@ -10,14 +10,14 @@ La carta no es una mera repetición del currículum. Su propósito es responder 
 
 1. **Apertura Directa:**
    - Referencia clara al puesto específico y a la empresa.
-   - Declaración de valor inicial: por qué el perfil multidisciplinar encaja con las necesidades inmediatas del equipo.
+   - Declaración de valor inicial: disponibilidad inmediata para teletrabajo vespertino/parcial y encaje con las tareas del equipo.
 
-2. **El Valor Diferencial (La Experiencia):**
-   - Cómo los 22 años de servicio en el Ejército del Aire en diagnóstico de aviónica y mantenimiento de sistemas críticos aportan disciplina, rigor procedimental, calidad y resolución bajo presión inalcanzables en perfiles convencionales.
+2. **El Valor Diferencial (Autonomía y Atención al Detalle):**
+   - Cómo su rigor organizativo, disciplina para el trabajo desde casa y atención meticulosa al detalle garantizan un flujo de trabajo fluido, sin errores y de rápida resolución.
 
-3. **El Encaje Técnico y Formativo:**
-   - Vinculación de la titulación ASIR, redes, Linux y desarrollo/automatización con las tecnologías específicas demandadas en la vacante.
+3. **El Encaje en Herramientas y Habilidades:**
+   - Vinculación práctica con las herramientas exigidas (Excel, Google Sheets, plataformas de soporte/chat como Zendesk, velocidad mecanográfica y redacción cuidada).
 
 4. **Cierre Profesional y Llamada a la Acción:**
-   - Disponibilidad para mantener una entrevista técnica.
+   - Disponibilidad para mantener una entrevista telemática o llamada de presentación.
    - Despedida formal y firma.

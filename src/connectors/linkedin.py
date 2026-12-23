@@ -8,12 +8,12 @@ from ..matching.normalizer import generar_hash
 class LinkedInConnector(BaseConnector):
     """Conector para LinkedIn Jobs mediante la API pública guest search."""
     URLS = [
-        ("LinkedIn Albacete Parcial", "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=tiempo%20parcial&location=Albacete%2C%20Castile-La%20Mancha%2C%20Spain"),
-        ("LinkedIn Albacete Tardes", "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=tarde&location=Albacete%2C%20Castile-La%20Mancha%2C%20Spain"),
         ("LinkedIn Teletrabajo Media Jornada", "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=tiempo%20parcial&location=Spain&f_WT=2"),
         ("LinkedIn Teletrabajo Tardes", "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=tarde&location=Spain&f_WT=2"),
         ("LinkedIn Teletrabajo Fines de Semana", "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=fin%20de%20semana&location=Spain&f_WT=2"),
-        ("LinkedIn España Aviónica Parcial", "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=avionica&location=Spain&f_JT=P")
+        ("LinkedIn Teletrabajo Atencion al Cliente", "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=atencion%20al%20cliente&location=Spain&f_WT=2"),
+        ("LinkedIn Teletrabajo Grabacion Datos", "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=grabacion%20de%20datos&location=Spain&f_WT=2"),
+        ("LinkedIn Teletrabajo Administrativo Remoto", "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=auxiliar%20administrativo&location=Spain&f_WT=2")
     ]
 
     def fetch(self) -> List[Dict[str, Any]]:

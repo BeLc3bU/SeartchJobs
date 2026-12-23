@@ -10,11 +10,11 @@ from ..matching.normalizer import generar_hash
 class IndeedConnector(BaseConnector):
     """Conector para Indeed España mediante emulación TLS de navegador (curl_cffi)."""
     URLS = [
-        ("Indeed Albacete Parcial", "https://es.indeed.com/jobs?q=tiempo+parcial&l=Albacete"),
-        ("Indeed Albacete Tardes", "https://es.indeed.com/jobs?q=tarde&l=Albacete"),
         ("Indeed Remoto Parcial", "https://es.indeed.com/jobs?q=tiempo+parcial&l=remoto"),
         ("Indeed Remoto Tardes", "https://es.indeed.com/jobs?q=tarde&l=remoto"),
         ("Indeed Remoto Fin de Semana", "https://es.indeed.com/jobs?q=fin+de+semana&l=remoto"),
+        ("Indeed Remoto Atencion Cliente", "https://es.indeed.com/jobs?q=atencion+al+cliente&l=remoto"),
+        ("Indeed Remoto Grabacion Datos", "https://es.indeed.com/jobs?q=grabacion+de+datos&l=remoto"),
     ]
 
     def fetch(self) -> List[Dict[str, Any]]:

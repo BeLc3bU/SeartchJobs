@@ -1,6 +1,6 @@
 """
 job_agent.py - Agente autónomo de búsqueda diaria de empleo personalizado.
-Diseñado para Pedro Úbeda Sánchez.
+Diseñado para Rosa (100% Teletrabajo, Tiempo Parcial Tardes / Fines de Semana).
 
 Fachada modular compatible con:
 - tests unitarios existentes (tests/test_agent.py)
