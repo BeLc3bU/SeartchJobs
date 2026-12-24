@@ -41,6 +41,30 @@
     "fecha_procesada": "2026-12-22T14:11:21.424626+00:00"
   },
   {
+    "id": "3eaa96dddf08",
+    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Lunes a Viernes de 14:30 a 22:00h (Con certificado de discapacidad)",
+    "empresa": "Vivofácil",
+    "ubicacion": "Cuenca",
+    "modalidad": "REMOTO",
+    "horario": "Jornada intensiva - tarde",
+    "salario": "No especificado",
+    "url": "https://www.infojobs.net/cuenca/asesor-atencion-al-cliente-con-ingles-lunes-viernes-14-30-22-00h-con-certificado-discapacidad/of-i847759460f4cbf80102691ff4e0605?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
+    "fuente": "InfoJobs",
+    "clasificacion": "B",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
+      "Gestión administrativa y ofimática: administrativa"
+    ],
+    "requisitos_verificar": [
+      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
+      "Verificar exigencia de certificación formal de inglés nivel B2"
+    ],
+    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
+    "fecha_publicacion": "2026-12-23T17:01:56Z",
+    "fecha_procesada": "2026-12-24T13:59:09.578139+00:00"
+  },
+  {
     "id": "9c7df7a067cb",
     "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Sábado a Miércoles de 14:30 a 22:00h (Con certificado de discapacidad)",
     "empresa": "Vivofácil",
@@ -613,28 +637,5 @@
     "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana + Tiempo parcial / media jornada. Oportunidad sólida para Rosa en Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
     "fecha_publicacion": "2026-12-23T08:35:20Z",
     "fecha_procesada": "2026-12-23T09:39:23.917161+00:00"
-  },
-  {
-    "id": "c8fd80ca2c26",
-    "puesto": "Helpdesk N1 – Gallego e Inglés (remoto, jornada parcial)",
-    "empresa": "SOSmatic",
-    "ubicacion": "Vigo",
-    "modalidad": "REMOTO",
-    "horario": "Jornada parcial - tarde",
-    "salario": "No especificado",
-    "url": "https://www.infojobs.net/vigo/helpdesk-n1-gallego-ingles-remoto-jornada-parcial/of-i184c830cfe41f78e9822a297102c1b?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
-    "fuente": "InfoJobs",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente, helpdesk, ticketing, chat"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana + Tiempo parcial / media jornada. Oportunidad sólida para Rosa en Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-21T10:55:49Z",
-    "fecha_procesada": "2026-12-21T15:34:49.954127+00:00"
   }
 ]
