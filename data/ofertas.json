@@ -1,5 +1,25 @@
 [
   {
+    "id": "fff494e6057d",
+    "puesto": "Teleoperador/a Atención al cliente. Perfil con Euskera.",
+    "empresa": "EMERGIA",
+    "ubicacion": "Vitoria-Gasteiz",
+    "modalidad": "REMOTO",
+    "horario": "Jornada parcial - indiferente",
+    "salario": "No especificado",
+    "url": "https://www.infojobs.net/vitoria-gasteiz/teleoperador-atencion-al-cliente.-perfil-con-euskera./of-ibc43c6fcb94507bbd1bef5dfa68d47?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
+    "fuente": "InfoJobs",
+    "clasificacion": "A",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas"
+    ],
+    "requisitos_verificar": [],
+    "motivo": "Teletrabajo 100% desde casa. Horario: Fin de semana + Tiempo parcial / media jornada. Oportunidad sólida para Rosa en Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
+    "fecha_publicacion": "2026-12-31T10:49:10Z",
+    "fecha_procesada": "2026-12-31T14:39:05.669265+00:00"
+  },
+  {
     "id": "06ba60feb395",
     "puesto": "OFICIAL DE PROCURADOR",
     "empresa": "GESTION PROCESAL JURIDICA SLP.",
@@ -60,24 +80,219 @@
     "fecha_procesada": "2026-12-29T15:07:24.812141+00:00"
   },
   {
-    "id": "3b41d09f57db",
-    "puesto": "TELEOPERADOR/A 100% TELETRABAJO ATENCIÓN AL CLIENTE DE LUNES A VIERNES-SECTOR FINANCIERO Y BANCA",
-    "empresa": "Triangle Solutions RRHH",
+    "id": "fab92a32dc7f",
+    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Lunes a Viernes de 14:30 a 22:00h (Con certificado de discapacidad)",
+    "empresa": "Vivofácil",
+    "ubicacion": "Guadalajara",
+    "modalidad": "REMOTO",
+    "horario": "Jornada intensiva - tarde",
+    "salario": "No especificado",
+    "url": "https://www.infojobs.net/guadalajara/asesor-atencion-al-cliente-con-ingles-lunes-viernes-14-30-22-00h-con-certificado-discapacidad/of-i0269384c2c432cb13d053ed0fbd6b2?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
+    "fuente": "InfoJobs",
+    "clasificacion": "B",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
+      "Gestión administrativa y ofimática: administrativa"
+    ],
+    "requisitos_verificar": [
+      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
+      "Verificar exigencia de certificación formal de inglés nivel B2"
+    ],
+    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
+    "fecha_publicacion": "2026-12-30T14:35:40Z",
+    "fecha_procesada": "2026-12-31T14:39:05.764728+00:00"
+  },
+  {
+    "id": "fc3e97c17da8",
+    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Lunes a Viernes de 14:30 a 22:00h (Con certificado de discapacidad)",
+    "empresa": "Vivofácil",
+    "ubicacion": "Toledo",
+    "modalidad": "REMOTO",
+    "horario": "Jornada intensiva - tarde",
+    "salario": "No especificado",
+    "url": "https://www.infojobs.net/toledo/asesor-atencion-al-cliente-con-ingles-lunes-viernes-14-30-22-00h-con-certificado-discapacidad/of-i71db97a6cc4822aaeddf73f134f340?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
+    "fuente": "InfoJobs",
+    "clasificacion": "B",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
+      "Gestión administrativa y ofimática: administrativa"
+    ],
+    "requisitos_verificar": [
+      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
+      "Verificar exigencia de certificación formal de inglés nivel B2"
+    ],
+    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
+    "fecha_publicacion": "2026-12-30T15:25:12Z",
+    "fecha_procesada": "2026-12-31T14:39:05.743315+00:00"
+  },
+  {
+    "id": "6f54b327844c",
+    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Viernes a Martes de 14:30 a 22:00h (Con certificado de discapacidad)",
+    "empresa": "Vivofácil",
+    "ubicacion": "Guadalajara",
+    "modalidad": "REMOTO",
+    "horario": "Jornada intensiva - tarde",
+    "salario": "No especificado",
+    "url": "https://www.infojobs.net/guadalajara/asesor-atencion-al-cliente-con-ingles-viernes-martes-14-30-22-00h-con-certificado-discapacidad/of-i2eadc0ac7b442aa05a16c6b633561d?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
+    "fuente": "InfoJobs",
+    "clasificacion": "B",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
+      "Gestión administrativa y ofimática: administrativa"
+    ],
+    "requisitos_verificar": [
+      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
+      "Verificar exigencia de certificación formal de inglés nivel B2"
+    ],
+    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
+    "fecha_publicacion": "2026-12-31T10:11:03Z",
+    "fecha_procesada": "2026-12-31T14:39:05.734375+00:00"
+  },
+  {
+    "id": "74a4dfe650f2",
+    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Sábado a Miércoles de 14:30 a 22:00h (Con certificado de discapacidad)",
+    "empresa": "Vivofácil",
+    "ubicacion": "Guadalajara",
+    "modalidad": "REMOTO",
+    "horario": "Jornada intensiva - tarde",
+    "salario": "No especificado",
+    "url": "https://www.infojobs.net/guadalajara/asesor-atencion-al-cliente-con-ingles-sabado-miercoles-14-30-22-00h-con-certificado-discapacidad/of-i4a6256d99a41a6834d4975599df663?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
+    "fuente": "InfoJobs",
+    "clasificacion": "B",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
+      "Gestión administrativa y ofimática: administrativa"
+    ],
+    "requisitos_verificar": [
+      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
+      "Verificar exigencia de certificación formal de inglés nivel B2"
+    ],
+    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
+    "fecha_publicacion": "2026-12-31T10:31:53Z",
+    "fecha_procesada": "2026-12-31T14:39:05.725521+00:00"
+  },
+  {
+    "id": "68fd345dc51e",
+    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Viernes a Martes de 14:30 a 22:00h (Con certificado de discapacidad)",
+    "empresa": "Vivofácil",
+    "ubicacion": "Ciudad Real",
+    "modalidad": "REMOTO",
+    "horario": "Jornada intensiva - tarde",
+    "salario": "No especificado",
+    "url": "https://www.infojobs.net/ciudad-real/asesor-atencion-al-cliente-con-ingles-viernes-martes-14-30-22-00h-con-certificado-discapacidad/of-iacdfdfa90547efa07178e82ae1072a?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
+    "fuente": "InfoJobs",
+    "clasificacion": "B",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
+      "Gestión administrativa y ofimática: administrativa"
+    ],
+    "requisitos_verificar": [
+      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
+      "Verificar exigencia de certificación formal de inglés nivel B2"
+    ],
+    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
+    "fecha_publicacion": "2026-12-31T11:45:47Z",
+    "fecha_procesada": "2026-12-31T14:39:05.716699+00:00"
+  },
+  {
+    "id": "0f76dc62037c",
+    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Viernes a Martes de 14:30 a 22:00h (Con certificado de discapacidad)",
+    "empresa": "Vivofácil",
+    "ubicacion": "Valladolid",
+    "modalidad": "REMOTO",
+    "horario": "Jornada intensiva - tarde",
+    "salario": "No especificado",
+    "url": "https://www.infojobs.net/valladolid/asesor-atencion-al-cliente-con-ingles-viernes-martes-14-30-22-00h-con-certificado-discapacidad/of-ie6bb73a26842e998d3f1125503df0d?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
+    "fuente": "InfoJobs",
+    "clasificacion": "B",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
+      "Gestión administrativa y ofimática: administrativa"
+    ],
+    "requisitos_verificar": [
+      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
+      "Verificar exigencia de certificación formal de inglés nivel B2"
+    ],
+    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
+    "fecha_publicacion": "2026-12-31T12:05:41Z",
+    "fecha_procesada": "2026-12-31T14:39:05.707988+00:00"
+  },
+  {
+    "id": "231fce3e0aab",
+    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Viernes a Martes de 14:30 a 22:00h (Con certificado de discapacidad)",
+    "empresa": "Vivofácil",
+    "ubicacion": "Cuenca",
+    "modalidad": "REMOTO",
+    "horario": "Jornada intensiva - tarde",
+    "salario": "No especificado",
+    "url": "https://www.infojobs.net/cuenca/asesor-atencion-al-cliente-con-ingles-viernes-martes-14-30-22-00h-con-certificado-discapacidad/of-i00e44b90464553a6ccc8647ded94a0?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
+    "fuente": "InfoJobs",
+    "clasificacion": "B",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
+      "Gestión administrativa y ofimática: administrativa"
+    ],
+    "requisitos_verificar": [
+      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
+      "Verificar exigencia de certificación formal de inglés nivel B2"
+    ],
+    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
+    "fecha_publicacion": "2026-12-31T12:21:25Z",
+    "fecha_procesada": "2026-12-31T14:39:05.698997+00:00"
+  },
+  {
+    "id": "c4d038e2367e",
+    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Sábado a Miércoles de 14:30 a 22:00h (Con certificado de discapacidad)",
+    "empresa": "Vivofácil",
+    "ubicacion": "Cuenca",
+    "modalidad": "REMOTO",
+    "horario": "Jornada intensiva - tarde",
+    "salario": "No especificado",
+    "url": "https://www.infojobs.net/cuenca/asesor-atencion-al-cliente-con-ingles-sabado-miercoles-14-30-22-00h-con-certificado-discapacidad/of-i1f3707fb844e00950f07df856cb260?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
+    "fuente": "InfoJobs",
+    "clasificacion": "B",
+    "estado": "NUEVA",
+    "requisitos_cumple": [
+      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
+      "Gestión administrativa y ofimática: administrativa"
+    ],
+    "requisitos_verificar": [
+      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
+      "Verificar exigencia de certificación formal de inglés nivel B2"
+    ],
+    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
+    "fecha_publicacion": "2026-12-31T12:40:32Z",
+    "fecha_procesada": "2026-12-31T14:39:05.690278+00:00"
+  },
+  {
+    "id": "ad1415676a53",
+    "puesto": "Teleoperador/a con Italiano o Frances |Madrid",
+    "empresa": "Moove Cars",
     "ubicacion": "Madrid",
     "modalidad": "REMOTO",
     "horario": "Jornada parcial - indiferente",
     "salario": "No especificado",
-    "url": "https://www.infojobs.net/madrid/teleoperador-100-teletrabajo-atencion-al-cliente-lunes-viernes-sector-financiero-banca/of-i2477dbdb6745fc97b984e8820dc6b3?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
+    "url": "https://www.infojobs.net/madrid/teleoperador-con-italiano-frances-madrid/of-i7c015949a6435983172f216f044d3e?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
     "fuente": "InfoJobs",
-    "clasificacion": "A",
+    "clasificacion": "B",
     "estado": "NUEVA",
     "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente"
+      "Atención al cliente y soporte a usuarios: zendesk, resolución de incidencias, atención telefónica, soporte",
+      "Gestión administrativa y ofimática: tramitación"
     ],
-    "requisitos_verificar": [],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Tiempo parcial / media jornada. Oportunidad sólida para Rosa en Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-21T16:34:27Z",
-    "fecha_procesada": "2026-12-28T16:50:03.745367+00:00"
+    "requisitos_verificar": [
+      "Confirmar con la empresa compatibilidad con tiempo parcial por la tarde o fin de semana"
+    ],
+    "motivo": "Teletrabajo 100% desde casa. Horario: Tiempo parcial / media jornada. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
+    "fecha_publicacion": "2026-12-31T09:54:43Z",
+    "fecha_procesada": "2026-12-31T14:39:05.680448+00:00"
   },
   {
     "id": "19c094348929",
@@ -462,388 +677,5 @@
     "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
     "fecha_publicacion": "2026-12-29T14:45:30Z",
     "fecha_procesada": "2026-12-29T15:07:24.825287+00:00"
-  },
-  {
-    "id": "222c3a6e195e",
-    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Lunes a Viernes de 14:30 a 22:00h (Con certificado de discapacidad)",
-    "empresa": "Vivofácil",
-    "ubicacion": "Valladolid",
-    "modalidad": "REMOTO",
-    "horario": "Jornada intensiva - tarde",
-    "salario": "No especificado",
-    "url": "https://www.infojobs.net/valladolid/asesor-atencion-al-cliente-con-ingles-lunes-viernes-14-30-22-00h-con-certificado-discapacidad/of-i36389445ae499a9180cdd514c13731?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
-    "fuente": "InfoJobs",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
-      "Gestión administrativa y ofimática: administrativa"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-28T09:10:29Z",
-    "fecha_procesada": "2026-12-28T16:50:03.925631+00:00"
-  },
-  {
-    "id": "1cf4bb52995b",
-    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Viernes a Martes de 14:30 a 22:00h (Con certificado de discapacidad)",
-    "empresa": "Vivofácil",
-    "ubicacion": "Valladolid",
-    "modalidad": "REMOTO",
-    "horario": "Jornada intensiva - tarde",
-    "salario": "No especificado",
-    "url": "https://www.infojobs.net/valladolid/asesor-atencion-al-cliente-con-ingles-viernes-martes-14-30-22-00h-con-certificado-discapacidad/of-i8971a5b0ea4f5a9d42bb6c4339546f?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
-    "fuente": "InfoJobs",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
-      "Gestión administrativa y ofimática: administrativa"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-28T10:28:57Z",
-    "fecha_procesada": "2026-12-28T16:50:03.913620+00:00"
-  },
-  {
-    "id": "034eac3b9f55",
-    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Lunes a Viernes de 14:30 a 22:00h (Con certificado de discapacidad)",
-    "empresa": "Vivofácil",
-    "ubicacion": "Guadalajara",
-    "modalidad": "REMOTO",
-    "horario": "Jornada intensiva - tarde",
-    "salario": "No especificado",
-    "url": "https://www.infojobs.net/guadalajara/asesor-atencion-al-cliente-con-ingles-lunes-viernes-14-30-22-00h-con-certificado-discapacidad/of-i686bc19ce8493fb5b8bcd024a82b67?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
-    "fuente": "InfoJobs",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
-      "Gestión administrativa y ofimática: administrativa"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-28T09:23:35Z",
-    "fecha_procesada": "2026-12-28T16:50:03.900211+00:00"
-  },
-  {
-    "id": "6f8cdc6cce15",
-    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Lunes a Viernes de 14:30 a 22:00h (Con certificado de discapacidad)",
-    "empresa": "Vivofácil",
-    "ubicacion": "Cuenca",
-    "modalidad": "REMOTO",
-    "horario": "Jornada intensiva - tarde",
-    "salario": "No especificado",
-    "url": "https://www.infojobs.net/cuenca/asesor-atencion-al-cliente-con-ingles-lunes-viernes-14-30-22-00h-con-certificado-discapacidad/of-iab431febcc4716b2b280dbddc3e019?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
-    "fuente": "InfoJobs",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
-      "Gestión administrativa y ofimática: administrativa"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-28T09:41:19Z",
-    "fecha_procesada": "2026-12-28T16:50:03.887451+00:00"
-  },
-  {
-    "id": "f70af4aa0c27",
-    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Viernes a Martes de 14:30 a 22:00h (Con certificado de discapacidad)",
-    "empresa": "Vivofácil",
-    "ubicacion": "Ciudad Real",
-    "modalidad": "REMOTO",
-    "horario": "Jornada intensiva - tarde",
-    "salario": "No especificado",
-    "url": "https://www.infojobs.net/ciudad-real/asesor-atencion-al-cliente-con-ingles-viernes-martes-14-30-22-00h-con-certificado-discapacidad/of-i5848b698b14180b1c5cd996fd78a5c?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
-    "fuente": "InfoJobs",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
-      "Gestión administrativa y ofimática: administrativa"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-28T10:56:41Z",
-    "fecha_procesada": "2026-12-28T16:50:03.875423+00:00"
-  },
-  {
-    "id": "89027bcb073b",
-    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Lunes a Viernes de 14:30 a 22:00h (Con certificado de discapacidad)",
-    "empresa": "Vivofácil",
-    "ubicacion": "Toledo",
-    "modalidad": "REMOTO",
-    "horario": "Jornada intensiva - tarde",
-    "salario": "No especificado",
-    "url": "https://www.infojobs.net/toledo/asesor-atencion-al-cliente-con-ingles-lunes-viernes-14-30-22-00h-con-certificado-discapacidad/of-i22a8c1a9ca457e9231073dabbe226c?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
-    "fuente": "InfoJobs",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
-      "Gestión administrativa y ofimática: administrativa"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-28T10:05:34Z",
-    "fecha_procesada": "2026-12-28T16:50:03.863959+00:00"
-  },
-  {
-    "id": "37dbc68b8467",
-    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Viernes a Martes de 14:30 a 22:00h (Con certificado de discapacidad)",
-    "empresa": "Vivofácil",
-    "ubicacion": "Cuenca",
-    "modalidad": "REMOTO",
-    "horario": "Jornada intensiva - tarde",
-    "salario": "No especificado",
-    "url": "https://www.infojobs.net/cuenca/asesor-atencion-al-cliente-con-ingles-viernes-martes-14-30-22-00h-con-certificado-discapacidad/of-i327f1a1da64a6fb9af8ea11a7814e7?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
-    "fuente": "InfoJobs",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
-      "Gestión administrativa y ofimática: administrativa"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-28T11:48:57Z",
-    "fecha_procesada": "2026-12-28T16:50:03.852142+00:00"
-  },
-  {
-    "id": "d6a1d9853732",
-    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Viernes a Martes de 14:30 a 22:00h (Con certificado de discapacidad)",
-    "empresa": "Vivofácil",
-    "ubicacion": "Guadalajara",
-    "modalidad": "REMOTO",
-    "horario": "Jornada intensiva - tarde",
-    "salario": "No especificado",
-    "url": "https://www.infojobs.net/guadalajara/asesor-atencion-al-cliente-con-ingles-viernes-martes-14-30-22-00h-con-certificado-discapacidad/of-i7763bb1ab142d883d831a28ca73f3b?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
-    "fuente": "InfoJobs",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
-      "Gestión administrativa y ofimática: administrativa"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-28T14:13:51Z",
-    "fecha_procesada": "2026-12-28T16:50:03.840718+00:00"
-  },
-  {
-    "id": "eb268c3e89c3",
-    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Sábado a Miércoles de 14:30 a 22:00h (Con certificado de discapacidad)",
-    "empresa": "Vivofácil",
-    "ubicacion": "Guadalajara",
-    "modalidad": "REMOTO",
-    "horario": "Jornada intensiva - tarde",
-    "salario": "No especificado",
-    "url": "https://www.infojobs.net/guadalajara/asesor-atencion-al-cliente-con-ingles-sabado-miercoles-14-30-22-00h-con-certificado-discapacidad/of-ie9159798074cc5bc7ec9974295e315?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
-    "fuente": "InfoJobs",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
-      "Gestión administrativa y ofimática: administrativa"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-28T14:39:38Z",
-    "fecha_procesada": "2026-12-28T16:50:03.829227+00:00"
-  },
-  {
-    "id": "2c6b13312571",
-    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Sábado a Miércoles de 14:30 a 22:00h (Con certificado de discapacidad)",
-    "empresa": "Vivofácil",
-    "ubicacion": "Cuenca",
-    "modalidad": "REMOTO",
-    "horario": "Jornada intensiva - tarde",
-    "salario": "No especificado",
-    "url": "https://www.infojobs.net/cuenca/asesor-atencion-al-cliente-con-ingles-sabado-miercoles-14-30-22-00h-con-certificado-discapacidad/of-ic9b8d7dcd94a8ea2c30570999e180a?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
-    "fuente": "InfoJobs",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
-      "Gestión administrativa y ofimática: administrativa"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-28T14:58:50Z",
-    "fecha_procesada": "2026-12-28T16:50:03.817415+00:00"
-  },
-  {
-    "id": "ff4cea5370b3",
-    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Sábado a Miércoles de 14:30 a 22:00h (Con certificado de discapacidad)",
-    "empresa": "Vivofácil",
-    "ubicacion": "Toledo",
-    "modalidad": "REMOTO",
-    "horario": "Jornada intensiva - tarde",
-    "salario": "No especificado",
-    "url": "https://www.infojobs.net/toledo/asesor-atencion-al-cliente-con-ingles-sabado-miercoles-14-30-22-00h-con-certificado-discapacidad/of-i03948f1ed44296a307e4a9d6ced1c0?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
-    "fuente": "InfoJobs",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
-      "Gestión administrativa y ofimática: administrativa"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-28T15:19:24Z",
-    "fecha_procesada": "2026-12-28T16:50:03.805418+00:00"
-  },
-  {
-    "id": "bb7b44e13df1",
-    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Sábado a Miércoles de 14:30 a 22:00h (Con certificado de discapacidad)",
-    "empresa": "Vivofácil",
-    "ubicacion": "Ciudad Real",
-    "modalidad": "REMOTO",
-    "horario": "Jornada intensiva - tarde",
-    "salario": "No especificado",
-    "url": "https://www.infojobs.net/ciudad-real/asesor-atencion-al-cliente-con-ingles-sabado-miercoles-14-30-22-00h-con-certificado-discapacidad/of-ia70eeab90e44119c94b1c781568886?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
-    "fuente": "InfoJobs",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
-      "Gestión administrativa y ofimática: administrativa"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-28T15:34:41Z",
-    "fecha_procesada": "2026-12-28T16:50:03.793178+00:00"
-  },
-  {
-    "id": "874ed3fc0d16",
-    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Sábado a Miércoles de 14:30 a 22:00h (Con certificado de discapacidad)",
-    "empresa": "Vivofácil",
-    "ubicacion": "Valladolid",
-    "modalidad": "REMOTO",
-    "horario": "Jornada intensiva - tarde",
-    "salario": "No especificado",
-    "url": "https://www.infojobs.net/valladolid/asesor-atencion-al-cliente-con-ingles-sabado-miercoles-14-30-22-00h-con-certificado-discapacidad/of-iacd2ec18624c78854fa4369d110010?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
-    "fuente": "InfoJobs",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
-      "Gestión administrativa y ofimática: administrativa"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-28T15:48:58Z",
-    "fecha_procesada": "2026-12-28T16:50:03.781467+00:00"
-  },
-  {
-    "id": "d3021ab6f761",
-    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Viernes a Martes de 14:30 a 22:00h (Con certificado de discapacidad)",
-    "empresa": "Vivofácil",
-    "ubicacion": "Toledo",
-    "modalidad": "REMOTO",
-    "horario": "Jornada intensiva - tarde",
-    "salario": "No especificado",
-    "url": "https://www.infojobs.net/toledo/asesor-atencion-al-cliente-con-ingles-viernes-martes-14-30-22-00h-con-certificado-discapacidad/of-i3d05e9bee24701b70cf084ab6c801d?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
-    "fuente": "InfoJobs",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
-      "Gestión administrativa y ofimática: administrativa"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde + Fin de semana. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-28T16:38:32Z",
-    "fecha_procesada": "2026-12-28T16:50:03.769759+00:00"
-  },
-  {
-    "id": "6dec9dfadc52",
-    "puesto": "ASESOR/A ATENCIÓN AL CLIENTE CON INGLÉS - Lunes a Viernes de 14:30 a 22:00h (Con certificado de discapacidad)",
-    "empresa": "Vivofácil",
-    "ubicacion": "Ciudad Real",
-    "modalidad": "REMOTO",
-    "horario": "Jornada intensiva - tarde",
-    "salario": "No especificado",
-    "url": "https://www.infojobs.net/ciudad-real/asesor-atencion-al-cliente-con-ingles-lunes-viernes-14-30-22-00h-con-certificado-discapacidad/of-i93fa8531a94ee3ab8009b89cb72a4f?applicationOrigin=search-new&page=1&sortBy=RELEVANCE",
-    "fuente": "InfoJobs",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Atención al cliente y soporte a usuarios: atención al cliente, recepción de llamadas, soporte",
-      "Gestión administrativa y ofimática: administrativa"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Turno de tarde. Oportunidad sólida para Rosa en Administración / Gestión Documental + Atención al Cliente / Soporte con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "2026-12-28T16:11:30Z",
-    "fecha_procesada": "2026-12-28T16:50:03.758207+00:00"
-  },
-  {
-    "id": "75e17b4164f3",
-    "puesto": "Developer Specialist (Kafka)",
-    "empresa": "CAS TRAINING",
-    "ubicacion": "100% En remoto",
-    "modalidad": "REMOTO",
-    "horario": "No especificado",
-    "salario": "27000 € - 39000 €  Bruto/año",
-    "url": "https://www.tecnoempleo.com/developer-specialist-kafka-cas-training/j2ee-java-platform-enterprise-edit/rf-f88810d0d2e893396348",
-    "fuente": "Tecnoempleo",
-    "clasificacion": "B",
-    "estado": "NUEVA",
-    "requisitos_cumple": [
-      "Gestión de pedidos y atención ecommerce: amazon"
-    ],
-    "requisitos_verificar": [
-      "Verificar si la oferta exige nivel de inglés alto para operativa diaria",
-      "Verificar exigencia de certificación formal de inglés nivel B2"
-    ],
-    "motivo": "Teletrabajo 100% desde casa. Horario: Fin de semana. Oportunidad sólida para Rosa en Ecommerce / Pedidos con encaje en soporte, gestión y ofimática.",
-    "fecha_publicacion": "Mon, 28 Dec 2026 08:50:49 +0000",
-    "fecha_procesada": "2026-12-28T16:50:03.672540+00:00"
   }
 ]
